@@ -1,0 +1,26 @@
+export default {
+  slug: 'beli-mobil-akhir-tahun-diskon',
+  judul: "Beli mobil akhir tahun: diskon besar atau stok sisa?",
+  jenis: 'mobil',
+  topik: 'Harga',
+  iso: '2026-08-28',
+  tanggal: '28 Agustus 2026',
+  ringkas:
+    'Akhir tahun selalu ramai promo. Yang perlu dicek bukan besarnya diskon, tapi tahun pembuatan dan kelengkapan surat.',
+  isi: [
+    'Desember di diler selalu meriah. Spanduk diskon, bonus aksesori, dan undian berhadiah menghiasi ruang pamer. Seorang teman tergoda dan membeli mobil dengan potongan puluhan juta. Senang sekali sampai dia sadar satu hal: mobilnya buatan tahun sebelumnya, dan nilai jualnya mengikuti tahun pembuatan, bukan tahun pembelian.',
+    { subjudul: "Kenapa akhir tahun jadi musim diskon mobil" },
+    'Ini bukan cerita langka. Akhir tahun adalah waktu diler membersihkan stok. Mobil yang diproduksi awal tahun dan belum terjual akan didiskon besar. Secara fisik tidak ada masalah, mobilnya baru. Tapi ada beberapa hal yang perlu diperiksa sebelum ikut promo.',
+    { subjudul: "5 hal yang harus dicek sebelum beli mobil diskon" },
+    'Pertama, tahun pembuatan. Lihat di STNK dan dokumen kendaraan. Kalau Anda membeli pada Desember dan mobilnya buatan Januari tahun yang sama, itu wajar. Tapi kalau buatannya dua tahun lalu, nilainya sudah turun satu tingkat sebelum Anda memakainya. Minta potongan yang sepadan dan tanyakan konsekuensinya pada nilai jual.',
+    'Kedua, kelengkapan surat. Kadang mobil stok lama sudah berpindah tangan antar diler atau pernah dipakai sebagai kendaraan demo. Pastikan statusnya baru, bukan bekas demo, dan cek kilometer di odometer. Mobil demo biasanya berjalan beberapa ribu kilometer dengan berbagai pengemudi.',
+    'Ketiga, bonus yang ditawarkan. Aksesori dan asuransi memang menguntungkan, tapi nilainya sering dibesar-besarkan. Bandingkan harga mobil tanpa bonus di diler lain. Kadang diskon tunai lebih menguntungkan daripada paket aksesori yang tidak Anda butuhkan.',
+    'Keempat, soal pembiayaan. Promo bunga rendah biasanya terikat tenor tertentu dan uang muka minimum. Hitung total pembayaran sampai lunas, bukan hanya angsuran bulanan. Bunga rendah dengan tenor panjang bisa lebih mahal daripada bunga biasa dengan tenor pendek.',
+    'Kelima, waktu pengiriman. Menjelang akhir tahun, stok warna favorit sering habis. Kalau Anda memaksa membeli warna tertentu, mungkin harus menunggu pengiriman tahun berikutnya, dan itu memengaruhi tahun pembuatan. Tanyakan tanggal pengiriman secara tertulis.',
+    { subjudul: "Beli mobil akhir tahun atau tunggu tahun depan?" },
+    'Lalu, apakah membeli akhir tahun selalu buruk? Tidak. Kalau Anda mendapat tahun pembuatan yang sesuai, surat lengkap, dan diskon yang benar-benar mengurangi total pembayaran, itu kesempatan bagus. Yang perlu dihindari adalah membeli karena panik melihat promo berbatas waktu.',
+    'Saran saya, datang ke diler dengan daftar pertanyaan tertulis. Tahun pembuatan, status kendaraan, kelengkapan surat, total pembayaran, dan masa berlaku penawaran. Jangan tanda tangan sebelum semua terjawab. Sales yang baik tidak akan keberatan.',
+    'Ingat juga, diskon besar tidak selalu berarti untung. Kadang yang didiskon adalah warna yang tidak laku, atau varian yang akan digantikan model baru bulan depan. Kalau model barunya lebih baik dengan harga mirip, diskon itu kehilangan maknanya.',
+    'Kesimpulannya, akhir tahun adalah waktu yang layak untuk membeli, asal Anda tahu apa yang dibeli. Diskon adalah alat penjual, bukan hadiah. Yang menentukan untung atau tidak tetap perhitungan Anda sendiri, bukan besar angka yang dicoret di spanduk.',
+  ],
+}

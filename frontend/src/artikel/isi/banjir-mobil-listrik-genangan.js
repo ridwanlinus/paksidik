@@ -1,0 +1,26 @@
+export default {
+  slug: 'banjir-mobil-listrik-genangan',
+  judul: "Mobil listrik nerabas banjir: aman atau berisiko?",
+  jenis: 'mobil',
+  topik: 'Musim hujan',
+  iso: '2026-10-23',
+  tanggal: '23 Oktober 2026',
+  ringkas:
+    'Baterai kedap air memang, tapi kedap air bukan berarti bebas menerjang banjir setinggi lutut.',
+  isi: [
+    'Hujan deras seminggu lalu membuat jalan depan kompleks saya berubah jadi kolam. Airnya tidak terlalu tinggi, mungkin setinggi mata kaki orang dewasa. Yang lewat dengan motor matic banyak yang mogok. Yang lewat dengan mobil bensin pelan-pelan aman. Lalu lewat satu mobil listrik, melaju dengan tenang, dan sontak jadi bahan obrolan di grup warga.',
+    { subjudul: "Mobil listrik aman nerabas banjir?" },
+    'Pertanyaannya wajar: memangnya mobil listrik boleh nerabas banjir? Jawaban singkatnya, boleh dalam batas tertentu, dan batas itu lebih rendah daripada yang dibayangkan orang. Baterai dan motor listrik memang dirancang tertutup rapat, sering dengan standar ketahanan air tertentu. Tapi kedap air untuk cipratan dan genangan pendek berbeda dengan berendam.',
+    { subjudul: "Komponen mobil listrik yang tetap rentan air" },
+    'Yang sering dilupakan, mobil listrik tetap punya komponen yang rentan. Ada konektor, sensor, modul elektronik, dan bagian interior yang bisa kemasukan air. Kalau air masuk ke kabin, karpet dan jok akan lama kering, dan itu bisa memicu jamur serta korosi pada sambungan listrik di bawah dashbor. Biaya membereskannya tidak murah.',
+    'Ada juga masalah tekanan air. Saat mobil melaju di genangan, air terdorong ke segala arah dengan tekanan lebih besar daripada saat diam. Segel yang tahan terhadap cipratan bisa kewalahan. Ditambah lagi, kita tidak pernah tahu ada lubang atau batu di bawah air. Saya pernah melihat mobil bensin berhenti mendadak karena knalpotnya terendam, dan kejadian serupa bisa merusak komponen bawah mobil listrik.',
+    { subjudul: "Mitos mobil listrik lebih aman dari banjir" },
+    'Lalu bagaimana dengan klaim bahwa mobil listrik lebih aman dari banjir dibanding mobil bensin? Sebagian benar. Mobil listrik tidak punya saluran udara mesin yang bisa menghisap air, jadi risiko "hidrolik" atau air masuk ke ruang bakar tidak ada. Itu kelebihan nyata. Tapi bukan berarti bebas. Sistem kelistrikan tegangan tinggi punya sistem pengaman sendiri, dan kalau sistem itu mendeteksi gangguan, mobil bisa menolak menyala.',
+    'Pengalaman pemilik di forum-forum juga beragam. Ada yang melintasi genangan setinggi setengah roda tanpa masalah. Ada yang harus masuk bengkel karena lampu indikator menyala setelah menerjang banjir. Perbedaan itu masuk akal, karena kedalaman, kecepatan, dan waktu berendam sangat menentukan.',
+    { subjudul: "Aturan aman saat melewati genangan" },
+    'Saran praktis saya begini. Kalau genangan lebih tinggi dari setengah roda, jangan coba-coba, cari jalan lain. Kalau harus lewat, lakukan pelan dan stabil, jangan berhenti di tengah, dan jangan memacu supaya air tidak membentuk gelombang. Setelah keluar, jangan langsung memarkir mobil. Biarkan air menetes, dan keringkan bagian yang basah.',
+    'Untuk pemilik mobil bensin, aturan serupa berlaku dengan tambahan satu hal: jangan memaksa mesin menyala kalau sudah terlanjur mati di dalam genangan. Air bisa terhisap masuk. Lebih baik evakuasi dan periksa dulu.',
+    'Yang paling penting sebenarnya bukan soal listrik atau bensin, melainkan kebiasaan. Banyak orang memaksakan lewat karena takut terlambat, lalu berakhir dengan biaya perbaikan yang jauh lebih besar daripada keterlambatan satu jam. Saya pernah melakukannya, dan saya menyesal.',
+    'Jadi, berani bawa mobil listrik nerabas banjir? Berani, tapi dengan ukuran. Baterai boleh jadi lebih tahan air daripada mesin bensin, tapi dompet Anda tetap sama tipisnya saat harus mengganti modul elektronik. Air dan listrik memang bisa akur, asal tidak dipaksa berpelukan.',
+  ],
+}

@@ -1,0 +1,26 @@
+export default {
+  slug: 'parkir-basement-motor-matic',
+  judul: "Motor matic di tanjakan parkir basement: 7 tips agar tidak memalukan",
+  jenis: 'motor',
+  topik: 'Tips',
+  iso: '2026-06-19',
+  tanggal: '19 Juni 2026',
+  ringkas:
+    'Tanjakan basement yang licin dan sempit menguji teknik, bukan tenaga motor. Gas dan rem harus bekerja bersama.',
+  isi: [
+    'Saya pernah menyaksikan kejadian yang bikin malu di parkir basement sebuah mal. Seorang pengendara motor matic berhenti di tengah tanjakan, tidak bisa melanjutkan, dan akhirnya harus turun mendorong motornya sambil ditonton beberapa orang. Bukan karena motornya lemah, tapi karena tekniknya kurang.',
+    { subjudul: "Kenapa tanjakan basement bikin panik" },
+    'Tanjakan basement punya ciri khas: kemiringan cukup tajam, permukaan licin karena semen mengkilap, ruang sempit, dan sering ada mobil yang mengantre. Ini kombinasi yang menuntut kendali, bukan kecepatan.',
+    { subjudul: "7 tips motor matic di tanjakan basement" },
+    'Pertama, jangan berhenti di tengah tanjakan kalau tidak perlu. Antre di bawah, di tempat datar, dan tunggu sampai ada ruang. Berhenti di tanjakan membuat motor harus mulai dari nol, dan itu bagian tersulit.',
+    'Kedua, gunakan kedua rem saat berhenti. Rem depan untuk menahan, rem belakang untuk menjaga kestabilan. Jangan menggantung motor dengan gas saja, karena CVT akan memanas dan motor bisa merayap.',
+    'Ketiga, saat akan bergerak, buka gas dengan mantap sambil melepas rem belakang perlahan. Jangan melepas kedua rem sekaligus, karena motor bisa mundur. Latih di tanjakan sepi sebelum mencoba di basement yang ramai.',
+    'Keempat, jaga jarak dengan kendaraan di depan. Di tanjakan, kendaraan di depan bisa mundur sedikit saat mulai bergerak. Beri jarak cukup agar Anda punya ruang bermanuver.',
+    'Kelima, perhatikan permukaan. Basement sering licin karena debu dan bekas oli. Hindari berbelok tajam di tanjakan, dan jangan mengerem mendadak. Ban yang sudah aus akan lebih mudah kehilangan cengkeraman.',
+    'Keenam, kalau membawa penumpang, minta turun dulu di tanjakan curam. Ini bukan soal tidak percaya diri, tapi soal keselamatan. Penumpang bisa naik lagi setelah tanjakan.',
+    'Ketujuh, jangan ragu menggunakan jalur alternatif. Beberapa basement punya ramp dengan kemiringan lebih landai atau lift motor. Mengambil jalur yang lebih panjang tapi aman selalu lebih baik.',
+    { subjudul: "Pastikan CVT sehat sebelum nanjak" },
+    'Soal motor, pastikan CVT dalam kondisi baik. Roller yang aus membuat motor sulit menyalurkan tenaga di tanjakan. Rem yang kurang pakem juga berbahaya saat menahan motor. Periksa keduanya sebelum sering parkir di basement.',
+    'Kesimpulannya, tanjakan basement bukan ujian tenaga motor, tapi ujian teknik pengendara. Gas yang tepat, rem yang bekerja bersama, dan jarak yang cukup membuat semuanya lebih mudah. Dan kalau terpaksa berhenti, jangan panik. Turun, tuntun motor, lalu coba lagi.',
+  ],
+}

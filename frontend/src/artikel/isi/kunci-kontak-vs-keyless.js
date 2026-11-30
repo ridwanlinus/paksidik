@@ -1,0 +1,27 @@
+export default {
+  slug: 'kunci-kontak-vs-keyless',
+  judul: "Kunci kontak vs keyless di motor: mana yang lebih aman dari maling?",
+  jenis: 'motor',
+  topik: 'Keamanan',
+  iso: '2026-07-31',
+  tanggal: '31 Juli 2026',
+  ringkas:
+    'Keyless mempersulit pencurian dengan cara lama, tapi tidak membuat motor Anda kebal. Ada celah yang jarang dibicarakan.',
+  isi: [
+    'Motor saya yang lama hilang di parkiran mal. Kuncinya masih di saku, motornya tidak ada. Polisi bilang kemungkinan besar dibawa dengan mobil pikap, bukan dikendarai. Sejak itu saya jadi perhatian soal sistem keamanan, termasuk perdebatan kunci kontak biasa versus keyless.',
+    { subjudul: "Cara kerja kunci kontak motor" },
+    'Kunci kontak biasa menggunakan kunci fisik yang diputar. Untuk mencuri, maling harus membobol rumah kunci atau mengganti switch. Butuh waktu dan alat. Kelemahannya, kunci bisa diduplikasi, dan rumah kunci lama makin mudah dibobol.',
+    { subjudul: "Cara kerja keyless dan risikonya" },
+    'Keyless menggunakan remote yang berkomunikasi dengan modul di motor. Tanpa remote terdeteksi, mesin tidak bisa dinyalakan. Untuk pencurian dengan cara lama, ini memang lebih sulit. Tapi ada beberapa celah yang perlu dipahami.',
+    { subjudul: "3 celah keamanan keyless" },
+    'Celah pertama, relay attack. Dengan perangkat penguat sinyal, maling bisa memperpanjang jangkauan remote Anda dari dalam rumah ke motor di parkiran. Motor mengira remote ada di dekatnya, lalu menyala. Ini bukan teori fiksi, sudah banyak terjadi di berbagai negara.',
+    'Celah kedua, remote yang tertinggal. Jika Anda meninggalkan remote di bagasi atau jaket yang tertinggal di motor, sistem akan mengizinkan mesin menyala. Beberapa motor memberi peringatan, tapi tidak semuanya.',
+    'Celah ketiga, remote hilang atau baterai habis. Ini bukan soal pencurian, tapi soal kepraktisan. Baterai remote yang habis bisa membuat Anda terjebak. Sebagian besar motor menyediakan prosedur darurat, tapi prosedurnya tidak selalu mudah diingat.',
+    'Lalu apakah keyless lebih aman? Untuk pencurian oportunistik di parkiran, sering kali iya, karena maling biasanya mencari motor yang paling mudah. Tapi motor dengan keyless juga bisa diangkat ke pikap tanpa menyala sama sekali. Jadi keamanan sejati tetap bergantung pada penguncian tambahan.',
+    { subjudul: "Yang lebih penting dari sistem kunci" },
+    'Beberapa hal yang menurut saya lebih penting daripada memilih keyless atau kunci biasa: parkir di tempat terang dan ramai, gunakan kunci cakram atau gembok, aktifkan alarm bila ada, dan jangan meninggalkan remote di motor. Untuk keyless, simpan remote dalam kantong berlapis logam saat di rumah agar sinyalnya tidak bisa diperkuat.',
+    'Soal kenyamanan, keyless jelas menang. Tidak perlu mengeluarkan kunci, cukup tekan tombol. Untuk pemakaian harian yang sering membawa barang, ini terasa praktis. Tapi kenyamanan bukan alasan untuk mengabaikan keamanan.',
+    'Kesimpulannya, sistem keamanan terbaik adalah kombinasi, bukan satu fitur. Keyless mempersulit cara lama, tapi tidak menutup semua celah. Kunci fisik juga bukan jaminan. Yang menentukan adalah kebiasaan Anda memarkir dan mengunci kendaraan.',
+    'Dan kalau motor Anda hilang, jangan hanya menyalahkan sistem keamanannya. Tanyakan juga di mana Anda memarkirnya, dan apakah ada kunci tambahan yang dipakai. Maling memilih yang paling mudah, bukan yang paling canggih.',
+  ],
+}

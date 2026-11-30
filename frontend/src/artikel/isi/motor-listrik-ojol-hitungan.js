@@ -1,0 +1,26 @@
+export default {
+  slug: 'motor-listrik-ojol-hitungan',
+  judul: "Motor listrik untuk ojek online: hitungan untung rugi pengemudi",
+  jenis: 'motor',
+  topik: 'Motor listrik',
+  iso: '2026-10-09',
+  tanggal: '9 Oktober 2026',
+  ringkas:
+    'Penghematan bensin besar, tapi ada tiga biaya yang tidak muncul di aplikasi: waktu, baterai, dan kesempatan.',
+  isi: [
+    'Saya sering sarapan di warung dekat rumah, dan di situ juga biasanya nongkrong beberapa pengemudi ojek online. Salah satunya, Mas Yanto, sudah setahun memakai motor listrik. Saya tanya bagaimana rasanya, dan dia menjawab singkat: "Hemat, tapi repot."',
+    'Hemat, karena biaya per kilometer jauh lebih kecil. Bensin motor bensin sekitar empat puluh kilometer per liter. Dengan pemakaian seratus lima puluh kilometer sehari, itu berarti hampir empat liter, sekitar lima puluh ribu rupiah. Motor listrik dengan pengisian di rumah atau di tempat penukaran baterai bisa menekan biaya itu jadi sepertiganya.',
+    { subjudul: "Hemat bensin, repot mengisi daya" },
+    'Repot, karena pengisian daya butuh waktu dan tempat. Kalau sistemnya baterai tukar, masalahnya berubah jadi ketersediaan stasiun. Kalau sistemnya cas di rumah, masalahnya waktu istirahat. Pengemudi ojek online bekerja dengan target harian. Setiap jam berhenti mengisi daya adalah jam tanpa penghasilan.',
+    { subjudul: "Hitung biaya sewa baterai motor listrik" },
+    'Mas Yanto memakai skema sewa baterai. Dia membayar biaya bulanan tetap, lalu menukar baterai di stasiun tertentu. Hitungannya masuk karena dia bisa menukar dalam hitungan menit. Tapi dia mengeluh soal jarak stasiun dari titik jemputnya. Kalau sedang dapat order di luar area, dia harus menolak atau rela kehabisan daya.',
+    'Ini poin yang sering terlewat dalam iklan motor listrik untuk pekerja. Kendaraan niaga bukan sekadar alat transportasi, tapi alat produksi. Waktu adalah uang. Kalau pengisian daya memakan satu jam sehari, itu satu jam potensi pendapatan yang hilang. Dikali tiga puluh hari, jumlahnya tidak kecil.',
+    { subjudul: "Baterai kerja keras, garansi jadi kunci" },
+    'Lalu soal baterai. Pemakaian niaga jauh lebih berat daripada pemakaian pribadi. Satu tahun pemakaian ojek online bisa setara tiga tahun pemakaian biasa. Baterai yang dijanjikan tahan lima tahun mungkin hanya bertahan dua sampai tiga tahun dalam kondisi ini. Pastikan kontrak sewa atau garansi mengakomodasi pemakaian berat.',
+    'Ketiga, soal perawatan dan servis. Motor listrik memang lebih sederhana, tanpa oli mesin, tanpa rantai, tanpa busi. Tapi rem, ban, dan bearing tetap butuh perawatan, dan bobot motor listrik yang lebih berat membuat komponen itu aus lebih cepat. Jaringan bengkel juga belum sebanyak bengkel motor bensin. Kalau motor harus masuk bengkel seminggu, penghasilan berhenti.',
+    'Meski begitu, saya tidak mau menutup mata pada keuntungannya. Motor listrik sunyi, halus, dan tidak bergetar. Bagi pengemudi yang bekerja delapan sampai sepuluh jam, itu bukan hal sepele. Beberapa teman Mas Yanto mengaku badan tidak sepegal dulu setelah pindah ke listrik.',
+    { subjudul: "Motor listrik cocok untuk pengemudi ojek online?" },
+    'Kesimpulan saya: motor listrik cocok untuk pengemudi ojek online yang rutenya terkonsentrasi di area dengan stasiun penukaran baterai, dan yang memakai skema sewa baterai. Kurang cocok untuk yang bekerja di area luas dengan jarak tempuh tinggi dan tidak punya tempat mengisi daya.',
+    'Sebelum memutuskan, hitung tiga hal ini: biaya harian (bensin atau listrik plus sewa baterai), waktu berhenti per hari, dan biaya penggantian komponen. Kalau totalnya lebih rendah dari motor bensin, silakan pindah. Kalau hanya lebih rendah di atas kertas tapi waktu kerja berkurang, hitungan itu belum selesai.',
+  ],
+}

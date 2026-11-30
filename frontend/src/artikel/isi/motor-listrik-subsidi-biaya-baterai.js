@@ -1,0 +1,26 @@
+export default {
+  slug: 'motor-listrik-subsidi-biaya-baterai',
+  judul: "Motor listrik subsidi: hemat bensin, siapa yang menanggung baterainya?",
+  jenis: 'motor',
+  topik: 'Motor listrik',
+  iso: '2026-11-13',
+  tanggal: '13 November 2026',
+  ringkas:
+    'Hitung-hitungan bensin memang menang jauh. Tapi setelah tiga tahun, angka di bengkel bisa bercerita lain.',
+  isi: [
+    'Tukang parkir di depan kantor saya sudah hafal kebiasaan penghuni gedung. Setiap pagi dia menunjuk satu motor listrik dan bilang, "Ini yang paling irit, Pak." Saya sempat mengangguk, lalu iseng menghitung. Motor itu menempuh sekitar tiga puluh kilometer sehari. Kalau pakai motor bensin kelas 125 cc, biayanya kira-kira dua belas ribu rupiah sehari. Dengan listrik dari rumah, mungkin tinggal seperempatnya.',
+    'Angka itu yang membuat motor listrik makin banyak di jalan. Ditambah subsidi dan kemudahan pembelian, ia jadi pilihan pertama buat pekerja yang ingin memangkas biaya transportasi. Saya tidak akan berpura-pura skeptis soal penghematan itu. Untuk pemakaian dalam kota yang jaraknya stabil, motor listrik memang sulit dikalahkan di pos biaya harian.',
+    { subjudul: "Hemat tagihan listrik motor listrik" },
+    'Tapi hitungan jangka panjang tidak berhenti di tagihan listrik. Ada satu komponen yang jarang dibicarakan di iklan: baterai. Komponen ini menyumbang porsi besar dari harga motor, dan masa pakainya tidak abadi. Setiap pengisian membuat kapasitasnya berkurang sedikit, perlahan, tanpa terasa. Setelah dua sampai tiga tahun, jarak tempuh yang tadinya enam puluh kilometer bisa jadi empat puluh. Itu bukan kerusakan, itu penuaan.',
+    'Saya sempat bertanya ke beberapa pemilik yang sudah memakai lebih dari dua tahun. Ceritanya mirip: motor masih jalan, tidak rewel, tapi jarak tempuhnya menyusut. Ada yang mulai menghitung ulang apakah masih cukup untuk pulang-pergi kerja tanpa mengisi di kantor. Ada juga yang mengaku sudah mulai malas mengisi daya karena colokan di rumah hanya satu dan dipakai bergantian dengan perangkat lain.',
+    { subjudul: "Kabar pemilik motor listrik dua tahun" },
+    'Sekarang bagian yang paling sering ditanyakan: kalau baterainya rusak, siapa yang bayar? Jawabannya tergantung merek dan garansi. Ada merek yang memberi garansi baterai lima tahun dengan syarat kapasitas turun di bawah batas tertentu, ada pula yang hanya dua tahun. Baca baik-baik klausulnya, karena yang dijanjikan biasanya bukan "baterai tidak akan rusak", melainkan "baterai akan diganti bila kapasitasnya turun melewati ambang".',
+    { subjudul: "Kalau baterai rusak, siapa yang bayar?" },
+    'Yang perlu diwaspadai, biaya penggantian di luar garansi bisa mencapai sepertiga sampai setengah harga motor baru. Kalau begitu, apakah penghematan bensin selama tiga tahun masih berarti? Tergantung pemakaian. Bagi yang menempuh empat puluh kilometer sehari, penghematan bisa menutup biaya baterai. Bagi yang hanya memakai belasan kilometer, penghematannya tipis, dan nilai jual kembali yang rendah membuat total biaya kepemilikan tidak seindah iklannya.',
+    'Ada juga hal-hal kecil yang tidak masuk brosur: rem yang butuh perawatan lebih rajin karena bobot motor listrik cenderung lebih berat, ban yang aus lebih cepat, dan jaringan servis yang belum sebanyak bengkel motor bensin. Di kota besar ini bukan masalah besar. Di kabupaten, bisa jadi masalah serius kalau motor harus menunggu sparepart berminggu-minggu.',
+    'Kesimpulan saya? Motor listrik bukan barang ajaib, tapi juga bukan jebakan. Dia cocok untuk pemakai berat dalam kota yang punya tempat mengisi daya sendiri dan tidak keberatan memakai motornya sampai baterainya menua. Dia kurang cocok untuk pemakai ringan yang berharap bisa menjual lagi dengan harga bagus setelah dua tahun.',
+    { subjudul: "3 hal sebelum membeli motor listrik" },
+    'Sebelum membeli, lakukan tiga hal ini. Pertama, catat jarak harian Anda selama seminggu, jangan menebak. Kedua, minta salinan ketentuan garansi baterai dan cari tahu harga penggantiannya di bengkel resmi. Ketiga, cek apakah ada bengkel resmi dalam radius yang masuk akal dari rumah Anda. Kalau ketiganya beres, silakan beli dan nikmati sunyinya motor listrik di pagi hari.',
+    'Sisanya, soal subsidi dan insentif, itu urusan pemerintah yang berubah tiap tahun. Jangan beli motor karena subsidi, beli karena hitungan Anda sendiri masuk. Subsidi bisa dicabut, kebiasaan Anda tidak.',
+  ],
+}

@@ -1,0 +1,26 @@
+export default {
+  slug: 'bore-up-harian-enak-di-awal',
+  judul: "Bore up motor harian: enak di awal, sakit di akhir",
+  jenis: 'motor',
+  topik: 'Modifikasi',
+  iso: '2026-09-18',
+  tanggal: '18 September 2026',
+  ringkas:
+    'Menambah cc memang menggoda. Tapi hitungan biaya setelahnya jarang masuk di perbincangan bengkel.',
+  isi: [
+    'Keponakan saya baru saja membore up motornya. Dari 125 cc menjadi 150 cc. Senang sekali, karena motornya sekarang responsif dan enak dipakai menyalip. Dua bulan kemudian dia menelepon, minta tolong didampingi ke bengkel. Motornya overheat saat macet.',
+    { subjudul: "Kenapa bore up motor menggoda" },
+    'Cerita ini bukan cerita baru. Bore up, yaitu memperbesar diameter silinder, adalah modifikasi paling populer karena hasilnya langsung terasa: tenaga naik, akselerasi lebih galak. Tapi bore up yang dilakukan tanpa perhitungan justru menciptakan masalah baru.',
+    { subjudul: "5 efek samping bore up untuk harian" },
+    'Pertama soal pendinginan. Mesin yang lebih besar menghasilkan lebih banyak panas, sementara sistem pendingin dan area sirip tetap sama. Pada motor berpendingin udara, ini masalah serius, terutama di lalu lintas macet. Suhu oli naik, viskositas turun, dan pelumasan berkurang. Hasilnya, komponen bergesek lebih cepat aus.',
+    'Kedua soal kompresi dan bahan bakar. Bore up biasanya menaikkan rasio kompresi. Kalau tetap memakai bahan bakar oktan rendah, ketukan bisa muncul, dan ECU akan menyesuaikan waktu pengapian untuk melindungi mesin. Tenaga yang tadinya naik jadi berkurang lagi. Untuk mendapatkan hasil optimal, sering kali perlu setelan ulang sistem bahan bakar.',
+    'Ketiga soal transmisi dan CVT. Mesin yang lebih bertenaga membebani kopling dan CVT lebih besar. Pada motor matic, roller dan belt akan menua lebih cepat. Pada motor manual, kampas kopling lebih cepat habis. Ini biaya lanjutan yang jarang dihitung di awal.',
+    'Keempat soal keandalan dan garansi. Bore up hampir selalu membatalkan garansi mesin. Kalau terjadi kerusakan, biaya perbaikan ditanggung sendiri. Dan karena spesifikasi mesin sudah berubah, nilai jual motor juga turun, kecuali pembeli berikutnya memang menyukai modifikasi.',
+    'Kelima soal legalitas. Di banyak daerah, modifikasi mesin yang mengubah kapasitas silinder tidak sesuai dengan dokumen kendaraan. Ini berisiko saat ada pemeriksaan atau saat mengurus surat-surat.',
+    { subjudul: "Syarat bore up yang aman dan awet" },
+    'Lalu apakah bore up selalu buruk? Tidak. Bore up yang dikerjakan dengan benar bisa andal. Syaratnya: kenaikan cc wajar, komponen penunjang diganti sesuai kebutuhan (piston, ring, klep, karburator atau injektor), sistem pendingin diperbaiki, dan setelan bahan bakar disesuaikan. Motor balap atau motor hobi yang jarang dipakai macet bisa menikmati hasilnya.',
+    'Tapi untuk motor harian yang dipakai kerja setiap hari, saya cenderung menyarankan berpikir dua kali. Kalau tujuan Anda hanya ingin motor terasa lebih responsif, ada cara yang lebih murah dan aman: perawatan rutin, ban dengan tekanan tepat, filter udara bersih, dan penggantian roller CVT sesuai kebutuhan. Hasilnya tidak sedramatis bore up, tapi risiko dan biayanya jauh lebih kecil.',
+    { subjudul: "Pelajaran dari keponakan saya" },
+    'Keponakan saya akhirnya mengganti motor ke kapasitas yang lebih besar dari pabrik. Biayanya lebih tinggi, tapi garansi tetap berlaku, dan dia tidak perlu khawatir overheat di kemacetan. Kadang cara termurah untuk mendapatkan tenaga lebih adalah membeli motor yang memang dirancang untuk itu.',
+  ],
+}

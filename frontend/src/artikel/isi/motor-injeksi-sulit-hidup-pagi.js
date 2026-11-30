@@ -1,0 +1,27 @@
+export default {
+  slug: 'motor-injeksi-sulit-hidup-pagi',
+  judul: "Motor injeksi sulit hidup pagi hari: 5 hal yang perlu dicek",
+  jenis: 'motor',
+  topik: 'Perawatan',
+  iso: '2026-07-24',
+  tanggal: '24 Juli 2026',
+  ringkas:
+    'Sebelum menyalahkan injektor, cek dulu aki, busi, dan filter udara. Masalahnya sering jauh lebih sederhana.',
+  isi: [
+    'Setiap pagi, tetangga saya menghidupkan motornya dengan ritual: tekan starter tiga kali, jeda, tekan lagi sambil memutar gas sedikit. Kadang berhasil, kadang tidak. Dia bilang motornya "kambuhan", padahal motornya baru berumur tiga tahun dan selalu diservis.',
+    { subjudul: "Motor injeksi seharusnya mudah distarter" },
+    'Motor injeksi seharusnya lebih mudah dihidupkan daripada motor karburator. Sistemnya mengatur bahan bakar secara otomatis berdasarkan suhu mesin dan udara. Kalau sulit hidup, biasanya ada komponen yang tidak bekerja sebagaimana mestinya. Lima hal ini yang paling sering menjadi penyebab.',
+    { subjudul: "5 penyebab motor injeksi sulit hidup pagi" },
+    'Pertama, aki. Starter elektrik membutuhkan arus besar. Aki yang mulai lemah masih bisa memutar starter, tapi putarannya tidak cukup cepat untuk memicu mesin. Gejalanya: starter terdengar berat, lampu redup saat starter ditekan. Periksa tegangan aki dengan multimeter, dan perhatikan usia pemakaian.',
+    'Kedua, busi. Busi yang sudah aus atau berkerak membuat percikan api lemah, terutama saat mesin dingin. Melepas dan memeriksa busi itu mudah. Warna ujungnya bisa memberi petunjuk: hitam basah berarti campuran terlalu kaya atau ada masalah pembakaran, putih pucat bisa berarti terlalu panas.',
+    'Ketiga, filter udara. Filter yang kotor mengurangi udara masuk, sehingga campuran bahan bakar menjadi tidak seimbang. Pada motor injeksi, sensor akan berusaha menyesuaikan, tapi ada batasnya. Penggantian filter udara murah dan bisa dilakukan sendiri.',
+    'Keempat, injektor kotor. Ini sering terjadi pada motor yang jarang dipakai atau sering mengisi bahan bakar di tempat yang kualitasnya tidak jelas. Endapan membuat semprotan tidak merata, terutama saat mesin dingin. Pembersihan injektor di bengkel resmi biasanya menggunakan cairan khusus.',
+    'Kelima, sensor suhu mesin atau sensor udara. Ini jarang, tapi bisa terjadi. Kalau sensor memberi pembacaan salah, sistem bahan bakar menghitung campuran yang tidak sesuai. Diagnosisnya butuh alat pemindai. Jangan menebak-nebak dengan mengganti komponen mahal sebelum diperiksa.',
+    { subjudul: "Kebiasaan pengguna yang bikin sulit starter" },
+    'Selain lima hal itu, ada kebiasaan pengguna yang berpengaruh. Jangan langsung memutar gas saat menghidupkan motor injeksi. Sistem sudah mengatur sendiri. Memutar gas justru bisa membuat mesin "banjir" bahan bakar. Cukup tekan starter dengan mantap.',
+    'Perhatikan juga bahan bakar. Motor injeksi modern membutuhkan oktan sesuai spesifikasi. Bahan bakar dengan oktan terlalu rendah bisa memicu ketukan dan membuat mesin sulit menyala, terutama saat dingin.',
+    { subjudul: "Kalau motor tetap harus diputar gasnya" },
+    'Kesimpulannya, motor injeksi yang sulit hidup bukan masalah sepele, tapi juga bukan selalu masalah besar. Mulai dari yang paling murah dan mudah diperiksa: aki, busi, filter udara. Kalau semua sehat, baru periksa sistem bahan bakar dengan alat.',
+    'Dan kalau motor Anda butuh diputar gasnya setiap pagi, jangan biasakan. Itu tanda ada yang salah, bukan karakter motor.',
+  ],
+}

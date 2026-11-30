@@ -1,0 +1,26 @@
+export default {
+  slug: 'oli-motor-murah-vs-mahal',
+  judul: "Oli motor murah vs mahal: bedanya kerasa di mana?",
+  jenis: 'motor',
+  topik: 'Perawatan',
+  iso: '2026-10-16',
+  tanggal: '16 Oktober 2026',
+  ringkas:
+    'Bukan soal angka di botol, tapi soal suhu kerja, usia pakai, dan seberapa sering Anda mengganti.',
+  isi: [
+    'Saya punya kebiasaan aneh: menyimpan botol oli bekas di rak bengkel rumah. Bukan untuk koleksi, tapi untuk membandingkan. Setelah bertahun-tahun, rak itu penuh botol dari berbagai merek dan harga. Dari situ saya belajar bahwa memilih oli bukan soal mahal atau murah, tapi soal cocok atau tidak.',
+    { subjudul: "Dua dasar memilih oli motor" },
+    'Dasar pertama: ikuti spesifikasi pabrikan. Di buku manual biasanya tertulis tingkat kekentalan, misalnya 10W-30 atau 10W-40, dan standar kualitas seperti JASO MB untuk motor matic. Oli dengan spesifikasi tepat akan bekerja baik, apa pun harganya. Oli mahal dengan kekentalan salah bisa lebih buruk daripada oli murah yang sesuai.',
+    'Dasar kedua: jenis oli. Oli mineral, semi sintetik, dan sintetik penuh punya ketahanan berbeda terhadap panas dan oksidasi. Oli mineral lebih cepat kehilangan kekentalan pada suhu tinggi. Oli sintetik lebih stabil, sehingga bisa dipakai lebih lama dan menjaga mesin tetap bersih. Karena itu, oli sintetik sering lebih mahal, bukan karena mereknya, tapi karena proses pembuatannya.',
+    { subjudul: "Bedanya oli murah dan mahal terasa di mana" },
+    'Lalu bedanya terasa di mana? Pada motor harian yang dipakai jarak pendek, perbedaannya tipis. Mesin tidak cukup panas untuk menguji batas oli. Yang lebih terasa adalah saat motor dipakai jauh, menanjak, atau sering berhenti-jalan di kemacetan. Dalam kondisi itu, oli yang stabil menjaga perpindahan gigi tetap halus dan suara mesin tidak kasar.',
+    'Saya pernah memakai oli murah pada motor matic dan menggantinya sesuai jadwal. Hasilnya tidak ada kerusakan, mesin tetap sehat sampai puluhan ribu kilometer. Tapi pada 2.000 kilometer terakhir sebelum ganti, tenaga terasa sedikit turun dan mesin lebih berisik. Dengan oli sintetik, penurunan itu datang lebih lambat.',
+    { subjudul: "Rajin ganti oli lebih penting dari merek" },
+    'Pertanyaan yang lebih penting sebenarnya bukan oli mana, tapi seberapa rajin Anda mengganti. Oli yang bagus tapi dipakai terlalu lama akan kalah dengan oli biasa yang diganti tepat waktu. Untuk pemakaian dalam kota yang penuh macet, jarak tempuh bukan satu-satunya patokan. Jam kerja mesin juga dihitung. Kalau motor Anda setiap hari berhenti-jalan selama dua jam, ganti oli lebih awal dari jadwal kilometer.',
+    'Ada juga faktor filter. Beberapa motor matic punya filter oli kasa yang perlu dibersihkan berkala. Kalau filter kotor, oli sebaik apa pun tidak bisa mengalir optimal. Ini yang sering terlewat saat servis, karena bengkel cepat biasanya hanya mengganti oli.',
+    'Soal harga, hitungannya begini. Selisih oli murah dan sintetik mungkin tiga puluh sampai lima puluh ribu rupiah per penggantian. Kalau Anda mengganti empat kali setahun, selisihnya sekitar seratus lima puluh ribu. Biaya itu sebanding dengan satu kali servis CVT. Bagi sebagian orang, itu layak. Bagi yang lain, tidak masalah memakai oli sesuai spesifikasi dan menggantinya lebih rajin.',
+    { subjudul: "Saran memilih oli motor harian" },
+    'Saran saya, jangan memilih oli berdasarkan harga di rak. Pilih berdasarkan spesifikasi, jenis pemakaian, dan jadwal ganti yang realistis. Kalau motor dipakai berat, naikkan kelas oli. Kalau hanya untuk beli sayur di pasar, oli sesuai spesifikasi sudah cukup.',
+    'Yang jelas, tidak ada oli ajaib yang membuat mesin awet tanpa perawatan. Mesin awet karena diganti oli tepat waktu, filter bersih, dan pemakaian yang wajar. Botol mahal tidak bisa menggantikan kebiasaan buruk.',
+  ],
+}

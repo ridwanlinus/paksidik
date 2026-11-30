@@ -1,0 +1,26 @@
+export default {
+  slug: 'suv-4x2-overlanding-akhir-pekan',
+  judul: "Overlanding akhir pekan: SUV 4x2 cukup atau wajib 4x4?",
+  jenis: 'mobil',
+  topik: 'Petualangan',
+  iso: '2026-09-25',
+  tanggal: '25 September 2026',
+  ringkas:
+    'Sebagian besar jalur "off-road" di sekitar kota sebenarnya bisa dilewati mobil keluarga. Yang kurang bukan traksi, tapi nyali dan ban.',
+  isi: [
+    'Teman saya baru membeli SUV 4x4. Bukan karena butuh, tapi karena ikut komunitas yang setiap bulan naik gunung. Dua bulan kemudian, dia mengaku jarang memakai mode 4x4. "Jalurnya ternyata jalan diperkeras, cuma basah," katanya, setengah kecewa.',
+    { subjudul: "Beda SUV 4x2 dan 4x4 di traksi" },
+    'Cerita ini sering terjadi. Kata "overlanding" membuat orang membayangkan melintasi sungai dan tanjakan berbatu. Kenyataan di sekitar kota-kota besar kita, sebagian besar jalur akhir pekan adalah jalan desa, jalan tanah, dan kadang jalan berbatu ringan. Untuk medan seperti itu, SUV 4x2 dengan ban yang tepat sudah lebih dari cukup.',
+    'Yang membedakan 4x2 dan 4x4 adalah traksi. Pada 4x2, tenaga disalurkan ke dua roda. Pada 4x4, ke empat roda. Dalam kondisi licin, tanjakan curam, atau pasir, 4x4 jelas lebih unggul. Tapi untuk jalan tanah kering atau berbatu ringan, 4x2 tidak kalah.',
+    { subjudul: "Ban dan ground clearance lebih menentukan" },
+    'Yang lebih penting daripada sistem penggerak adalah ban. Ban all-terrain dengan tapak kasar memberi traksi jauh lebih baik di jalan tanah dibanding ban jalan raya. Saya pernah membandingkan: SUV 4x2 dengan ban all-terrain bisa melewati tanjakan tanah yang membuat SUV 4x4 dengan ban jalan raya kesulitan.',
+    'Faktor kedua adalah ground clearance. Untuk melewati jalan rusak dan batu, ketinggian minimum dari tanah menentukan. SUV dengan clearance dua ratus milimeter sudah cukup untuk sebagian besar jalur ringan. Kalau clearance kurang, sehebat apa pun sistem penggeraknya, bagian bawah akan tergores.',
+    'Faktor ketiga, dan sering diremehkan, adalah bobot dan daya angkut. Banyak orang memuat kendaraan sampai penuh: tenda, kompor, air, dingklik, dan penumpang. Beban berlebih membuat suspensi bekerja di batasnya dan ban mudah amblas di tanah lembek. Saya pernah ikut rombongan yang salah satu mobilnya terbenam bukan karena tidak punya 4x4, tapi karena terlalu berat.',
+    { subjudul: "Kapan SUV 4x4 benar-benar perlu" },
+    'Jadi, kapan 4x4 benar-benar perlu? Kalau Anda sering melewati jalur dengan lumpur dalam, tanjakan curam berbatu, atau pasir. Kalau Anda berkendara di musim hujan ke jalur tanah yang tidak diperkeras. Kalau Anda membawa trailer atau beban berat di medan sulit. Di luar itu, 4x2 dengan ban yang tepat lebih hemat bahan bakar, lebih ringan, dan lebih murah perawatannya.',
+    'Perlu diingat juga, 4x4 bukan jaminan. Saya pernah menyaksikan SUV 4x4 terperosok karena pengemudinya tidak paham cara memilih jalur. Sebaliknya, mobil 4x2 dengan pengemudi berpengalaman bisa melewati jalur yang sama dengan tenang. Kemampuan kendaraan hanya separuh cerita; sisanya keterampilan.',
+    { subjudul: "Saran sebelum membeli SUV untuk overlanding" },
+    'Saran praktis: sebelum membeli kendaraan untuk hobi ini, ikut satu kali trip dengan kendaraan sewaan atau teman. Lihat medannya, lihat apa yang benar-benar dibutuhkan. Jangan membeli berdasarkan video di media sosial yang dipotong dan dipercepat.',
+    'Kalau ternyata jalurnya ringan, uang yang tersisa bisa dipakai untuk ban yang lebih baik, peralatan darurat, dan pelatihan berkendara. Tiga hal itu memberi manfaat lebih besar daripada satu tombol 4x4 yang jarang dipakai.',
+  ],
+}

@@ -1,0 +1,26 @@
+export default {
+  slug: 'pantura-vs-tol-mudik',
+  judul: "Mudik lewat Pantura atau tol: untung rugi yang jarang dihitung",
+  jenis: 'mobil',
+  topik: 'Perjalanan',
+  iso: '2026-06-26',
+  tanggal: '26 Juni 2026',
+  ringkas:
+    'Tol lebih cepat dan tenang, Pantura lebih murah dan memberi cerita. Pilih sesuai tujuan perjalanan.',
+  isi: [
+    'Dua tahun lalu saya mudik lewat Pantura karena ingin melewati kota-kota yang dulu sering saya singgahi. Tahun lalu saya memilih tol karena waktu mepet. Dua pengalaman itu membuat saya paham bahwa pertanyaannya bukan mana yang lebih baik, tapi mana yang cocok untuk perjalanan Anda.',
+    { subjudul: "Tol: cepat tapi ada biayanya" },
+    'Tol jelas lebih cepat. Perjalanan Jakarta–Semarang yang dulu memakan sepuluh jam bisa selesai enam sampai tujuh jam. Waktu tempuh lebih stabil, karena tidak melewati pasar, persimpangan, dan lampu merah. Bagi yang hanya ingin sampai, tol menang.',
+    'Tapi tol punya biaya. Selain tarif yang lumayan, konsumsi bahan bakar di kecepatan tinggi bisa lebih boros daripada di jalan biasa. Saya mencatat selisih sekitar lima sampai sepuluh persen dalam perjalanan serupa. Ditambah biaya makan di rest area yang cenderung lebih mahal.',
+    { subjudul: "Pantura: murah tapi penuh tantangan" },
+    'Pantura lebih murah. Tidak ada tarif tol, dan restoran di pinggir jalan menawarkan harga yang lebih ramah. Perjalanan juga lebih menarik: ada pasar, sawah, dan suasana kota-kota pesisir. Bagi yang tidak buru-buru, ini bagian dari mudik.',
+    'Tapi Pantura punya tantangan. Jalur ini penuh truk, motor, dan aktivitas pasar. Kecepatan rata-rata rendah, dan risiko kecelakaan lebih tinggi, terutama pada malam hari dan saat hujan. Saya pernah terjebak empat jam dalam kemacetan panjang di dekat pasar tradisional.',
+    { subjudul: "Keselamatan dan kenyamanan keluarga" },
+    'Faktor keselamatan juga perlu dihitung. Tol lebih aman bila kendaraan dalam kondisi baik, karena jalan lebar dan pemisah lajur. Tapi kecepatan tinggi menuntut kesiapan kendaraan dan pengemudi. Satu ban yang kurang angin bisa menjadi masalah besar di tol.',
+    'Faktor kenyamanan keluarga. Anak-anak biasanya lebih tenang di tol karena perjalanan lebih singkat dan rest area lebih teratur. Orang tua yang membawa banyak barang juga lebih mudah di tol. Sebaliknya, jika ingin berhenti sering untuk membeli oleh-oleh, Pantura lebih menyenangkan.',
+    { subjudul: "Kombinasi tol dan Pantura saat mudik" },
+    'Ada juga pilihan kombinasi. Sebagian rute bisa dilalui tol, lalu keluar untuk menempuh jalur kota yang ingin dikunjungi. Ini memberi keseimbangan antara waktu dan pengalaman. Kami pernah melakukannya, dan perjalanan terasa lebih hidup tanpa terlalu melelahkan.',
+    'Yang penting, jangan memaksakan tol hanya karena gengsi. Kalau anggaran terbatas, Pantura masih layak. Tapi jangan pula memaksakan Pantura demi hemat, kalau pengemudinya sudah lelah dan waktu terus berjalan. Keselamatan tetap nomor satu.',
+    'Kesimpulannya, tol dan Pantura adalah dua pilihan yang sama sahnya. Tol untuk waktu dan kenyamanan, Pantura untuk biaya dan pengalaman. Yang salah adalah membuat keputusan tanpa mempertimbangkan kondisi kendaraan, pengemudi, dan penumpang.',
+  ],
+}

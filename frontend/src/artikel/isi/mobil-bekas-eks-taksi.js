@@ -1,0 +1,26 @@
+export default {
+  slug: 'mobil-bekas-eks-taksi',
+  judul: "Mobil bekas eks taksi: murah, tapi apa yang sebenarnya dibeli?",
+  jenis: 'mobil',
+  topik: 'Mobil bekas',
+  iso: '2026-07-31',
+  tanggal: '31 Juli 2026',
+  ringkas:
+    'Harga bisa jauh di bawah pasaran. Yang perlu dihitung adalah jam mesin, bukan hanya kilometer di odometer.',
+  isi: [
+    'Seorang tetangga membeli mobil bekas eks armada dengan harga yang membuat semua orang iri. Mobilnya bersih, mesinnya halus, dan harganya hampir setengah dari pasaran. Tiga bulan kemudian dia mulai mengeluh: kaki-kaki berisik, AC kurang dingin, dan kopling mulai selip.',
+    'Cerita ini bukan untuk menakuti. Mobil eks armada bisa menjadi pembelian cerdas, asal Anda tahu apa yang dibeli. Masalahnya, banyak orang hanya melihat kilometer dan harga, tanpa mempertimbangkan jam kerja mesin.',
+    { subjudul: "Apa yang sudah dilalui mobil eks taksi" },
+    'Mobil taksi atau armada menempuh jarak jauh setiap hari, sering di kota dengan lalu lintas padat. Artinya, mesin bekerja berjam-jam dalam kondisi berhenti-jalan. Kilometer mungkin terlihat wajar karena odometer diputar atau karena mobil dipakai bergiliran, tapi jam kerjanya jauh lebih tinggi daripada mobil pribadi seusia.',
+    { subjudul: "Komponen mobil eks taksi yang paling aus" },
+    'Komponen yang paling terpengaruh adalah yang bergerak terus-menerus: kopling atau transmisi, rem, bearing, dan suspensi. Pada mobil dengan transmisi otomatis, oli transmisi perlu diperiksa dengan teliti karena sering dipakai dalam kondisi berat.',
+    'Interior juga perlu dicermati. Kursi, setir, dan pedal yang sudah tipis menunjukkan pemakaian intensif. Ini bukan masalah besar kalau harganya sesuai, tapi jadi masalah kalau Anda mengira mobilnya jarang dipakai.',
+    'Lalu soal dokumen dan riwayat. Mobil eks armada biasanya punya catatan servis berkala di bengkel resmi, dan itu keuntungan besar. Minta riwayat itu. Kalau tidak ada, setidaknya periksa status pajak, nomor rangka, dan apakah pernah terlibat kecelakaan besar.',
+    { subjudul: "Dokumen dan riwayat servis eks armada" },
+    'Yang perlu diwaspadai: mobil yang sudah dipakai beberapa pengemudi biasanya punya lebih banyak "kejutan" kecil. Setelan mesin, karet-karet, dan kelistrikan bisa saja sudah diutak-atik. Bawa mekanik yang Anda percaya untuk memeriksa, bukan hanya melihat bodi yang mengkilap.',
+    'Dari sisi harga, wajar bila mobil eks armada dijual lebih murah. Tapi jangan menganggap murah berarti untung. Hitung biaya perbaikan yang mungkin muncul dalam setahun pertama: kaki-kaki, AC, dan kopling. Kalau totalnya mendekati selisih harga dengan mobil pribadi, pembelian itu tidak lagi menarik.',
+    { subjudul: "Kapan mobil eks taksi layak dibeli" },
+    'Kalau Anda menemukan unit yang riwayat servisnya lengkap, kondisi mesinnya sehat, dan harganya masuk, mobil eks armada bisa menjadi pilihan bijak. Mobil yang dipakai terus biasanya dirawat lebih rutin daripada mobil pribadi yang hanya dipakai akhir pekan.',
+    'Kesimpulannya, jangan lihat kilometer saja. Lihat jam kerja, lihat riwayat, dan lihat kondisi komponen yang aus karena pemakaian. Mobil eks taksi bukan barang haram, tapi juga bukan barang murah yang otomatis menguntungkan.',
+  ],
+}

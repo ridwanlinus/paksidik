@@ -1,0 +1,27 @@
+export default {
+  slug: 'kaca-film-gelap-malam-hari',
+  judul: "Kaca film mobil gelap: nyaman di siang, berbahaya saat malam?",
+  jenis: 'mobil',
+  topik: 'Aksesori',
+  iso: '2026-08-21',
+  tanggal: '21 Agustus 2026',
+  ringkas:
+    'Makin gelap belum tentu makin nyaman. Ada batas di mana kaca film justru mengurangi kemampuan Anda melihat.',
+  isi: [
+    'Mobil baru saya datang dengan kaca film bawaan diler. Warnanya cukup gelap, dan di siang hari terasa nyaman sekali. Sampai suatu malam saya harus melewati jalan kampung tanpa lampu, dan saya sadar spion samping hampir tidak bisa melihat apa pun. Saya membuka jendela, dan baru sadar betapa gelapnya kaca film itu.',
+    { subjudul: "Fungsi kaca film mobil" },
+    'Kaca film punya dua fungsi utama: menolak panas dan mengurangi silau. Keduanya nyata manfaatnya di iklim kita. Tapi ada batas di mana manfaat itu berubah menjadi risiko.',
+    { subjudul: "Arti angka VLT dan penolakan panas" },
+    'Pertama, soal angka. Kaca film diukur dengan dua parameter: VLT (visible light transmission) dan penolakan panas. VLT menunjukkan berapa persen cahaya tampak yang masuk. Kaca film dengan VLT rendah berarti lebih gelap. Untuk kaca depan, aturan umumnya mensyaratkan VLT minimal tertentu agar pengemudi tetap bisa melihat jelas.',
+    { subjudul: "Kenapa kaca film gelap berbahaya di malam" },
+    'Kedua, soal malam. Semakin gelap kaca film, semakin sedikit cahaya yang masuk. Di malam hari, mata sudah beradaptasi dengan kondisi gelap. Ketika cahaya yang masuk dikurangi lagi, kemampuan melihat detail berkurang, terutama saat hujan atau di jalan tanpa penerangan.',
+    'Ketiga, soal spion. Banyak orang memasang kaca film sangat gelap di jendela samping, padahal spion samping mengandalkan jendela itu. Hasilnya, saat malam, spion praktis tidak berguna. Ini berbahaya saat berpindah lajur.',
+    'Keempat, soal kualitas bahan. Kaca film murah sering hanya mengandalkan pewarna, bukan lapisan metalik atau keramik. Warnanya pudar setelah beberapa tahun, dan penolakan panasnya berkurang. Kaca film berkualitas lebih mahal, tapi performanya stabil lebih lama.',
+    'Kelima, soal pemasangan. Kaca film yang dipasang sembarangan bisa menggelembung, tergores, atau membuat garis penglihatan terganggu. Untuk kaca depan, pemasangan yang buruk bisa menyebabkan distorsi optik, yang melelahkan mata dalam perjalanan jauh.',
+    { subjudul: "Pilihan kaca film yang masuk akal" },
+    'Lalu, pilihan apa yang masuk akal? Untuk kaca depan, pilih VLT yang memenuhi aturan dan tetap nyaman di malam hari. Untuk jendela samping depan, jangan terlalu gelap agar spion tetap berfungsi. Untuk jendela belakang dan samping belakang, boleh lebih gelap karena penumpang tidak mengemudi.',
+    'Saya sendiri sekarang memakai kaca film dengan penolakan panas tinggi tapi VLT cukup tinggi di kaca depan. Di siang hari, kabin tetap lebih sejuk. Di malam hari, saya masih bisa melihat dengan jelas. Tidak seideal kaca film gelap saat siang, tapi jauh lebih aman.',
+    'Ada juga tips sederhana: saat membeli mobil dengan kaca film bawaan, uji sendiri di malam hari sebelum menerima. Parkir di tempat gelap, lihat spion, lihat jalan. Kalau terlalu gelap, minta diler mengganti sebelum serah terima. Setelah mobil keluar, mengganti kaca film menjadi biaya Anda sendiri.',
+    'Kesimpulannya, kaca film adalah aksesori yang berguna, bukan sekadar gaya. Yang penting bukan seberapa gelap, tapi seberapa jelas Anda bisa melihat. Kabin yang sejuk tidak ada artinya kalau Anda tidak bisa melihat motor yang menyeberang di malam hari.',
+  ],
+}

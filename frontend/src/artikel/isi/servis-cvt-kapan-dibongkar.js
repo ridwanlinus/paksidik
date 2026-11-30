@@ -1,0 +1,26 @@
+export default {
+  slug: 'servis-cvt-kapan-dibongkar',
+  judul: "Servis CVT motor matic: kapan dibongkar, kapan cukup dibersihkan",
+  jenis: 'motor',
+  topik: 'Perawatan',
+  iso: '2026-09-25',
+  tanggal: '25 September 2026',
+  ringkas:
+    'Banyak motor matic dibongkar terlalu sering, banyak juga yang terlambat. Tanda-tandanya sebenarnya mudah dibaca.',
+  isi: [
+    'Di bengkel langganan saya, ada dua tipe pelanggan. Yang pertama datang setiap lima ribu kilometer minta CVT dibongkar, walau tidak ada keluhan. Yang kedua baru datang setelah motor bergetar hebat dan tenaganya hilang. Dua-duanya sama-sama kurang tepat.',
+    { subjudul: "Cara kerja CVT motor matic" },
+    'CVT pada motor matic bekerja dengan sabuk dan dua puli yang bergerak. Komponen utamanya: rumah roller, roller, kampas ganda, dan v-belt. Bagian-bagian ini bersentuhan langsung dan menghasilkan debu halus dari gesekan. Debu inilah yang lama-lama mengganggu kinerja.',
+    { subjudul: "Tanda CVT perlu diservis" },
+    'Tanda CVT perlu perhatian bisa dirasakan tanpa alat. Pertama, getaran saat mulai bergerak dari diam. Kalau motor bergetar seperti ingin mati lalu menyentak, biasanya roller sudah aus atau kampas ganda kotor. Kedua, tenaga terasa loyo saat menanjak, padahal mesin tidak bermasalah. Ketiga, suara mendesir dari bagian CVT yang makin keras.',
+    'Keempat, konsumsi bahan bakar memburuk tanpa perubahan rute. Kalau CVT tidak bekerja optimal, mesin bekerja lebih keras untuk kecepatan yang sama. Kelima, motor seperti "menggantung" di putaran tinggi saat kecepatan rendah, tanda v-belt mulai licin.',
+    { subjudul: "Kapan CVT dibongkar, kapan cukup dibersihkan" },
+    'Kapan sebaiknya dibongkar? Kalau tidak ada keluhan, pemeriksaan visual dan pembersihan setiap delapan sampai sepuluh ribu kilometer sudah cukup untuk pemakaian normal dalam kota. Kalau sering kena banjir, jalan berdebu, atau membawa beban berat, jaraknya diperpendek menjadi lima sampai enam ribu kilometer.',
+    'Yang penting, pembersihan tidak sama dengan penggantian. Debu bisa dibersihkan dengan kuas dan cairan pembersih. Roller yang masih bulat sempurna tidak perlu diganti hanya karena sudah dibongkar. Sebaliknya, roller yang permukaannya sudah rata atau penyok harus diganti, karena akan merusak performa dan bisa merusak rumah roller.',
+    { subjudul: "Masa pakai V-belt dan kampas ganda" },
+    'V-belt punya masa pakai. Umumnya diganti setiap dua puluh sampai dua puluh lima ribu kilometer, tapi kondisi jalan sangat memengaruhi. Belt yang sudah retak halus di permukaan, atau lebarnya berkurang, harus diganti walau belum waktunya. Belt putus di jalan bisa membuat motor sama sekali tidak bisa melaju.',
+    'Kampas ganda juga perlu diperiksa. Kalau permukaannya sudah tipis atau terkontaminasi oli, grip-nya berkurang dan motor bergetar saat mulai bergerak. Ini sering terjadi pada motor yang sering menerjang genangan dalam, karena air bisa masuk ke ruang CVT lewat saluran napas.',
+    'Soal biaya, servis CVT relatif murah dibandingkan kerusakan yang ditimbulkan kalau dibiarkan. Mengganti roller dan belt mungkin seharga dua sampai tiga kali isi tangki bensin. Tapi kalau rumah roller rusak karena roller yang aus dibiarkan, biayanya bisa berkali-kali lipat.',
+    'Saran saya: dengarkan motor Anda. Getaran halus yang muncul perlahan biasanya bukan bawaan pabrik, tapi tanda ada yang mulai aus. Jangan tunggu sampai motor berhenti di tengah jalan, dan jangan pula membongkar CVT setiap bulan tanpa alasan. Perawatan yang tepat waktu selalu lebih murah daripada perbaikan.',
+  ],
+}

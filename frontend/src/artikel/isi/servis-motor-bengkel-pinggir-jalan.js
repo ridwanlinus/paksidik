@@ -1,0 +1,27 @@
+export default {
+  slug: 'servis-motor-bengkel-pinggir-jalan',
+  judul: "Servis motor di bengkel pinggir jalan: aman atau berjudi?",
+  jenis: 'motor',
+  topik: 'Perawatan',
+  iso: '2026-06-26',
+  tanggal: '26 Juni 2026',
+  ringkas:
+    'Banyak bengkel kecil jujur dan terampil. Yang berbahaya bukan ukurannya, tapi ketiadaan standar.',
+  isi: [
+    'Motor saya mogok di tengah perjalanan, jauh dari kota. Satu-satunya pilihan adalah bengkel kecil di pinggir jalan, beratap seng, dengan dua mekanik yang tampaknya baru bangun tidur. Saya ragu, tapi tidak ada pilihan lain. Hasilnya, motor saya kembali menyala dalam empat puluh menit.',
+    { subjudul: "Pengalaman mogok dan servis di jalan" },
+    'Pengalaman itu tidak selalu berakhir baik. Saya juga pernah kehilangan baut penting setelah servis di bengkel yang tidak dikenal. Jadi bagaimana menilai bengkel pinggir jalan saat darurat?',
+    { subjudul: "5 hal yang perlu dilihat di bengkel pinggir jalan" },
+    'Pertama, lihat kebersihan dan kerapian. Bengkel yang berantakan bukan otomatis buruk, tapi bengkel yang menyimpan komponen lepas di lantai dan mencampur oli bekas dengan oli baru patut diwaspadai. Kerapian menunjukkan cara berpikir mekaniknya.',
+    'Kedua, tanyakan apa yang akan dilakukan sebelum pekerjaan dimulai. Mekanik yang baik bisa menjelaskan dengan sederhana. Kalau jawabannya hanya "nanti dicek dulu", minta estimasi biaya maksimal agar tidak kaget.',
+    'Ketiga, minta komponen lama ditunjukkan. Ini berlaku untuk semua bengkel, tapi terutama untuk bengkel yang tidak Anda kenal. Komponen pengganti harus sesuai dengan keluhan yang Anda sampaikan.',
+    'Keempat, perhatikan alat yang dipakai. Bengkel sederhana yang punya kunci torsi dan alat ukur biasanya lebih teliti. Bengkel yang hanya memakai kunci pas dan palu masih bisa bagus untuk pekerjaan ringan, tapi kurang cocok untuk pekerjaan presisi.',
+    'Kelima, jangan memaksakan pekerjaan besar. Untuk tambal ban, ganti busi, atau setel rantai, bengkel pinggir jalan sering lebih cepat dan murah. Untuk turun mesin atau perbaikan CVT, lebih baik tunggu sampai bisa ke bengkel yang lebih lengkap.',
+    { subjudul: "Yang tidak boleh dikompromikan saat darurat" },
+    'Ada juga hal yang tidak boleh dikompromikan saat darurat. Jangan menerima penggantian komponen keselamatan dengan merek yang tidak jelas, seperti kampas rem atau ban. Kalau terpaksa, catat mereknya dan ganti dengan yang lebih baik begitu sampai di kota.',
+    'Soal harga, wajar bila bengkel pinggir jalan lebih murah. Tapi kalau harganya jauh lebih murah dari pasaran untuk pekerjaan besar, tanyakan komponen apa yang dipakai. Terkadang yang murah adalah komponen daur ulang tanpa jaminan.',
+    { subjudul: "Bengkel pinggir jalan bukan berjudi" },
+    'Kesimpulannya, bengkel pinggir jalan bukan tempat berjudi. Banyak di antaranya dikelola mekanik berpengalaman yang jujur. Yang menentukan adalah cara Anda bertanya, mengawasi, dan memilih pekerjaan yang sesuai kapasitasnya.',
+    'Dan kalau motor mogok di tengah perjalanan, ingat: bengkel terdekat yang bisa mengembalikan motor ke jalan sering lebih berharga daripada bengkel ideal yang jauh.',
+  ],
+}

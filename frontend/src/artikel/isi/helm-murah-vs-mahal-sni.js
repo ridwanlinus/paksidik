@@ -1,0 +1,28 @@
+export default {
+  slug: 'helm-murah-vs-mahal-sni',
+  judul: "Helm murah vs mahal: cukup SNI atau perlu lebih? Ini bedanya",
+  jenis: 'motor',
+  topik: 'Keselamatan',
+  iso: '2026-09-11',
+  tanggal: '11 September 2026',
+  ringkas:
+    'Label SNI adalah syarat minimum. Yang membedakan helm bagus dan helm asal-asalan justru hal-hal yang tidak terlihat.',
+  isi: [
+    'Saya pernah jatuh dari motor di usia dua puluh tahun. Kecepatannya tidak tinggi, mungkin tiga puluh kilometer per jam, di jalan basah. Helm murah saya retak di bagian samping, dan kepala saya tetap utuh. Sejak itu saya tidak pernah lagi meremehkan helm.',
+    'Tapi pengalaman itu juga membuat saya bertanya: apakah helm mahal benar-benar lebih aman, atau kita hanya membayar merek?',
+    { subjudul: "SNI adalah syarat minimum helm" },
+    'Jawaban singkatnya: label SNI adalah syarat minimum, bukan jaminan kualitas tertinggi. Helm berlabel SNI sudah melewati uji tertentu, termasuk ketahanan benturan dan sistem penahan. Tapi uji itu punya batas, dan tidak semua helm di pasar memenuhi standar dengan kualitas yang sama.',
+    { subjudul: "Lapisan dalam, cangkang, dan pengunci helm" },
+    'Yang membedakan helm bagus dan biasa ada di lapisan dalam. Helm berkualitas memakai lapisan penyerap benturan, biasanya polystyrene dengan kepadatan tertentu, yang dirancang untuk hancur secara terkendali saat benturan. Helm murah kadang memakai busa biasa yang tidak menyerap energi dengan baik.',
+    'Kedua, cangkang. Helm mahal sering memakai beberapa lapisan material atau serat tertentu agar ringan tapi kuat. Helm murah umumnya memakai plastik ABS tebal. ABS tidak buruk, tapi lebih berat dan bisa lebih kaku saat benturan, sehingga energi diteruskan ke kepala.',
+    'Ketiga, sistem penahan. Tali dagu dan pengunci harus kuat dan tidak mudah lepas. Ini sering terlihat sepele, padahal helm yang lepas saat benturan sama saja tidak dipakai. Saya pernah melihat helm murah yang penguncinya macet setelah beberapa bulan.',
+    'Keempat, ventilasi dan kenyamanan. Ini berpengaruh pada keselamatan secara tidak langsung. Helm yang panas membuat pengendara tidak fokus, dan helm yang tidak pas bisa bergeser saat berkendara. Helm mahal biasanya punya lapisan busa yang bisa disesuaikan dan ventilasi yang lebih baik.',
+    'Kelima, visor. Visor yang mudah tergores akan mengurangi jarak pandang, terutama saat malam atau hujan. Helm murah sering memakai visor yang cepat baret dan tidak bisa diganti.',
+    { subjudul: "Cara memilih helm sesuai anggaran" },
+    'Jadi, apakah harus membeli yang paling mahal? Tidak. Yang penting, helm harus pas, berlabel SNI, dan kondisinya baik. Helm mahal yang sudah pernah jatuh dan lapisan dalamnya retak justru lebih berbahaya daripada helm murah yang baru.',
+    'Cara memeriksa helm yang layak: coba pakai, goyangkan kepala. Helm tidak boleh bergeser berlebihan, tapi juga tidak boleh terlalu ketat sampai sakit. Periksa tanggal produksi, karena bahan helm menua. Umumnya helm perlu diganti setiap tiga sampai lima tahun, atau segera setelah benturan keras.',
+    { subjudul: "Kesalahan pemakaian helm yang sering terjadi" },
+    'Yang paling sering saya lihat di jalan: helm dipakai tapi talinya tidak dikunci. Ini sama saja tidak memakai helm. Sehebat apa pun helmnya, kalau lepas saat benturan, tidak ada gunanya.',
+    'Kesimpulan saya, beli helm sesuai anggaran tapi jangan berkompromi soal ukuran dan kondisi. Kalau harus memilih antara helm mahal dengan ukuran salah dan helm murah dengan ukuran pas, pilih yang pas. Kepala Anda hanya satu, dan tidak ada sparepart.',
+  ],
+}

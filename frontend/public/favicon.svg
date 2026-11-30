@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Gadai Cepat BPKB">
+  <rect width="64" height="64" rx="16" fill="#111111" />
+  <!-- Garis lebah: dua pita kuning di sisi atas dan bawah lambang. -->
+  <rect x="0" y="9" width="64" height="5" fill="#f5c400" />
+  <rect x="0" y="50" width="64" height="5" fill="#f5c400" />
+  <text
+    x="32"
+    y="41"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+    font-size="22"
+    font-weight="800"
+    fill="#f5c400"
+  >GC</text>
+</svg>

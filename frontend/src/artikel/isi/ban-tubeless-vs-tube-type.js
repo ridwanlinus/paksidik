@@ -1,0 +1,26 @@
+export default {
+  slug: 'ban-tubeless-vs-tube-type',
+  judul: "Ban tubeless vs tube type: mana yang cocok untuk jalan rusak?",
+  jenis: 'motor',
+  topik: 'Ban',
+  iso: '2026-10-02',
+  tanggal: '2 Oktober 2026',
+  ringkas:
+    'Tubeless lebih aman saat bocor, tube type lebih murah dan mudah diperbaiki di kampung. Tergantung Anda lewat mana.',
+  isi: [
+    'Setiap kali saya pulang ke kampung, ada satu hal yang selalu saya siapkan: tambalan ban. Bukan karena ban saya sering bocor, tapi karena jalan menuju rumah nenek dipenuhi pecahan kaca dan paku dari bengkel las. Di jalan seperti itu, jenis ban bukan soal selera, tapi soal bertahan hidup.',
+    { subjudul: "Beda ban tubeless dan tube type" },
+    'Mari kita mulai dari bedanya. Ban tubeless tidak memakai ban dalam. Udara ditahan oleh lapisan dalam ban yang menempel rapat di pelek. Ban tube type memakai ban dalam, dan udara ditahan oleh ban dalam itu. Keduanya punya kelebihan dan kekurangan yang sangat bergantung pada kondisi jalan.',
+    { subjudul: "Kelebihan dan kekurangan ban tubeless" },
+    'Kelebihan tubeless: kalau tertusuk paku, udara keluar perlahan, bukan mendadak. Anda masih bisa melanjutkan perjalanan beberapa kilometer untuk mencari bengkel. Ini perbedaan yang bisa menyelamatkan nyawa di jalan tol atau saat melaju cepat. Selain itu, tubeless lebih ringan dan tidak menimbulkan panas berlebih akibat gesekan ban dalam.',
+    'Kekurangan tubeless: memperbaikinya butuh alat dan keterampilan. Tidak semua bengkel pinggir jalan bisa menambal tubeless dengan benar. Kalau sembarangan, tambalan bisa lepas. Selain itu, ban tubeless lebih mahal, dan kalau pelek penyok, udara bisa merembes dari bibir pelek.',
+    { subjudul: "Kelebihan ban tube type untuk jalan rusak" },
+    'Kelebihan tube type: murah, mudah diperbaiki di mana saja, dan tahan terhadap pelek yang sedikit penyok. Di daerah dengan jalan rusak dan bengkel terbatas, ini nilai yang besar. Saya pernah menambal ban dalam di warung dengan tambalan panas, biayanya sepuluh ribu, dan ban bertahan berbulan-bulan.',
+    'Kekurangan tube type: saat bocor, udara bisa keluar cepat, terutama kalau sobekan cukup besar. Pada kecepatan tinggi, ban dalam juga menambah panas dan bobot. Dan kalau ban dalam terjepit saat pemasangan, bisa bocor lagi dalam hitungan hari.',
+    { subjudul: "Cara memilih ban sesuai medan" },
+    'Jadi mana yang lebih cocok? Kalau Anda banyak berkendara di jalan bagus, kecepatan tinggi, dan sering keluar kota, tubeless lebih aman. Kalau Anda banyak melewati jalan rusak, area pedesaan, atau sering membonceng beban berat di jalan berlubang, tube type masih masuk akal karena mudah diperbaiki.',
+    'Ada juga pertimbangan lain. Ban tubeless membutuhkan pelek yang baik. Kalau pelek sudah penyok atau berkarat di bibirnya, tubeless akan sering kehilangan tekanan. Dalam kasus itu, memaksakan tubeless hanya membuat repot.',
+    'Yang sering dilupakan: tekanan angin. Ban tubeless yang kurang angin lebih rentan rusak saat menghantam lubang, karena dinding ban bekerja lebih keras. Periksa tekanan seminggu sekali, bukan sebulan sekali. Ini lebih penting daripada memilih merek.',
+    'Saya sendiri memakai tubeless untuk perjalanan jauh dan tube type untuk motor tua yang sering saya bawa ke kampung. Bukan karena satu lebih baik dari yang lain, tapi karena kondisi jalannya berbeda. Kendaraan mengikuti medan, bukan sebaliknya.',
+  ],
+}

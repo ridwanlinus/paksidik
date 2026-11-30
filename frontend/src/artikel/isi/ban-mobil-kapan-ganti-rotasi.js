@@ -1,0 +1,25 @@
+export default {
+  slug: 'ban-mobil-kapan-ganti-rotasi',
+  judul: "Ban mobil: kapan cukup dirotasi dan kapan harus diganti",
+  jenis: 'mobil',
+  topik: 'Ban',
+  iso: '2026-07-10',
+  tanggal: '10 Juli 2026',
+  ringkas:
+    'Rotasi memperpanjang umur ban, tapi tidak bisa menyelamatkan ban yang sudah aus atau menua.',
+  isi: [
+    'Di bengkel, seorang pemilik mobil meminta bannya dirotasi karena sudah sepuluh ribu kilometer. Mekanik memeriksa, lalu menunjuk satu ban yang tapaknya hampir rata di sisi dalam. Ban itu sudah tidak layak, dan rotasi tidak akan menolong.',
+    { subjudul: "Apa itu rotasi ban mobil" },
+    'Rotasi ban adalah memindahkan posisi ban agar keausannya merata. Ban depan dan belakang aus di bagian yang berbeda: ban depan aus di sisi luar karena menikung, ban belakang aus di tengah karena dorongan. Dengan rotasi berkala, keausan bisa lebih seimbang, dan umur ban bertambah.',
+    { subjudul: "Kapan waktu rotasi ban mobil" },
+    'Kapan sebaiknya rotasi? Untuk pemakaian normal, setiap delapan sampai sepuluh ribu kilometer. Untuk mobil dengan penggerak depan, ban depan lebih cepat aus, jadi rotasi lebih penting. Ikuti pola di buku manual, biasanya ban depan dipindah ke belakang dan sebaliknya, dengan atau tanpa menyilang.',
+    { subjudul: "Kapan ban harus diganti, bukan dirotasi" },
+    'Tapi rotasi hanya berguna kalau ban masih layak. Ada tiga kondisi di mana ban harus diganti, bukan dirotasi. Pertama, tapak sudah tipis. Indikator aus di alur ban menunjukkan batas minimum. Kalau tapak sudah menyentuh indikator, cengkeraman di jalan basah sudah sangat berkurang.',
+    'Kedua, ada kerusakan fisik. Benjolan di dinding ban, sobekan, atau tusukan di sisi samping tidak bisa ditambal dengan aman. Ban dengan benjolan bisa pecah saat melaju, terutama di kecepatan tinggi. Jangan menunda penggantian.',
+    'Ketiga, ban sudah menua. Karet menua walau tapaknya masih tebal. Retak halus di dinding ban, atau karet yang terasa keras, menandakan ban sudah tidak lentur. Ban yang berumur lebih dari lima tahun sebaiknya diperiksa, walau kilometer masih rendah. Lihat kode tanggal produksi di dinding ban.',
+    { subjudul: "Tekanan angin lebih penting dari rotasi" },
+    'Selain itu, ada hal yang lebih penting daripada rotasi: tekanan angin. Ban yang kurang angin aus di kedua sisi, ban yang terlalu angin aus di tengah. Periksa tekanan seminggu sekali, saat ban dingin. Ini murah dan mencegah keausan tidak merata.',
+    'Perhatikan juga spooring dan balancing. Kalau setir bergetar di kecepatan tertentu, balancing perlu diperiksa. Kalau mobil menarik ke satu sisi atau ban aus tidak merata, spooring perlu dikoreksi. Rotasi pada mobil yang spooring-nya salah hanya memindahkan masalah.',
+    'Kesimpulannya, rotasi adalah perawatan, bukan solusi. Lakukan berkala untuk memeratakan keausan, tapi periksa kondisi ban secara menyeluruh. Ban adalah satu-satunya bagian mobil yang menyentuh jalan. Menghemat di bagian ini adalah penghematan yang paling berisiko.',
+  ],
+}

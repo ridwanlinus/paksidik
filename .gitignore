@@ -1,0 +1,7 @@
+node_modules/
+frontend/dist/
+backend/server
+backend/lease-server
+.env
+deploy_keys/
+data/

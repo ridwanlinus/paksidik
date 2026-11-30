@@ -1,0 +1,27 @@
+export default {
+  slug: 'mobil-listrik-cina-harga-jatuh',
+  judul: "Harga mobil listrik Cina jatuh: kenapa dan siapa yang gigit jari",
+  jenis: 'mobil',
+  topik: 'Mobil listrik',
+  iso: '2026-11-13',
+  tanggal: '13 November 2026',
+  ringkas:
+    'Diskon puluhan juta dalam setahun bukan lagi kabar burung. Enak buat yang belum beli, perih buat yang sudah.',
+  isi: [
+    'Minggu lalu saya duduk di ruang tunggu bengkel, ditemani mesin kopi yang suaranya lebih halus daripada mobil saya. Di sebelah, seorang bapak membuka ponsel dan menunjukkan tangkapan layar iklan: mobil listrik yang dia beli tahun lalu sekarang ditawarkan dengan potongan yang hampir setara uang muka rumah kecil. Dia tidak marah, cuma menghela napas panjang, lalu bilang, "Ya sudah, namanya juga beli mobil." Kalimat itu kedengarannya pasrah, padahal isinya campuran antara menyesal dan mencoba ikhlas.',
+    'Saya paham rasanya. Selama dua tahun terakhir, pasar mobil listrik di Indonesia berubah dari barang pameran di mal menjadi barang yang diobral di pinggir jalan. Merek-merek baru datang silih berganti, masing-masing membawa baterai lebih besar, layar lebih lebar, dan harga yang terus ditekan. Yang tadinya harga perkenalan, sekarang jadi harga normal. Yang tadinya normal, sekarang jadi harga obral.',
+    { subjudul: "Kenapa harga mobil listrik Cina jatuh" },
+    'Pertanyaannya sederhana: kenapa bisa secepat ini? Jawabannya juga sederhana, walau tidak enak didengar. Produksi global sedang besar-besaran, kapal pengangkut mobil berjejer di pelabuhan, sementara daya serap pasar dalam negeri tidak secepat itu. Ditambah lagi banyak merek harus berebut pangsa pasar sebelum merek lain masuk. Hasilnya, perang harga. Bagi konsumen yang belum beli, ini bulan madu. Bagi yang sudah beli, ini pengingat bahwa mobil bukan tabungan.',
+    { subjudul: "Uji mobil listrik untuk pemakaian harian" },
+    'Saya sempat menguji satu unit listrik murah sepanjang akhir pekan. Bukan uji angka nol ke seratus, tapi uji kehidupan sehari-hari: antar anak sekolah, belanja bulanan, dan satu perjalanan keluar kota yang membuat saya belajar soal jarak tempuh realistis. Yang saya catat, mobil-mobil ini sudah jauh lebih matang daripada dua tahun lalu. Suspensi tidak lagi terasa seperti kursi busa, peredam kabin lumayan, dan fitur keselamatan standarnya sudah layak.',
+    { subjudul: "Nilai jual mobil listrik yang tak ada di brosur" },
+    'Tapi ada harga yang tidak tertulis di brosur. Nilai jual kembali. Saya cek beberapa grup jual beli, dan mobil listrik setahun pemakaian bisa kehilangan nilai lebih dalam daripada mobil bensin sekelasnya. Bukan karena mobilnya rusak, tapi karena harga barunya terus turun. Kalau harga baru turun dua puluh persen, harga bekas mau tidak mau ikut turun, entah pemiliknya rela atau tidak.',
+    { subjudul: "Soal baterai mobil listrik" },
+    'Lalu soal baterai. Banyak orang bertanya apakah baterai akan cepat soak. Jawaban jujurnya: tergantung cara pakai dan iklim. Di negara panas seperti kita, baterai yang selalu diisi penuh dan sering dipakai fast charging memang lebih cepat menua. Tapi untuk pemakaian wajar dalam kota, saya belum melihat bukti bahwa baterai mobil listrik modern rusak dalam tiga tahun. Yang lebih sering terjadi adalah pemilik tidak tahu kondisi kesehatannya karena tidak pernah mengecek.',
+    'Jadi, siapa yang diuntungkan? Pertama, tentu yang belum beli. Diskon dan bonus aksesori sekarang jauh lebih masuk akal daripada tahun lalu. Kedua, yang memakai mobil untuk jarak dekat dan punya tempat mengisi daya di rumah. Ketiga, mereka yang tidak terlalu memikirkan nilai jual karena berencana memakai sampai lama, minimal delapan tahun.',
+    'Dan siapa yang dirugikan? Yang beli dengan harapan bisa dijual lagi setahun kemudian tanpa kehilangan banyak uang. Maaf, itu harapan yang tidak cocok untuk kendaraan yang teknologinya masih bergerak cepat. Sama seperti ponsel: beli karena butuh, bukan karena ingin untung.',
+    { subjudul: "Saran sebelum membeli mobil listrik Cina" },
+    'Saran saya sederhana. Kalau memang butuh mobil untuk pemakaian harian dan listriknya bisa diisi di rumah, sekarang adalah waktu yang lumayan. Pilih merek yang punya jaringan servis jelas, tanya soal garansi baterai secara tertulis, dan jangan tergoda varian termurah kalau fitur keselamatannya dipotong. Tapi kalau Anda tipe yang gampang gondok melihat iklan diskon, tunggu saja. Harga masih akan bergerak.',
+    'Yang jelas, zaman ketika mobil listrik dianggap barang mewah sudah selesai. Sekarang dia barang konsumsi biasa yang ikut aturan pasar: ada promo, ada obral, ada yang kecewa. Dan seperti kata bapak di bengkel tadi, beli mobil itu bukan investasi. Kalau mau investasi, beli tanah. Mobil tugasnya mengantar Anda ke tempat kerja, bukan menaikkan harga diri.',
+  ],
+}

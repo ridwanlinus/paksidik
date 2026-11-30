@@ -1,0 +1,15 @@
+# API PHP: index.php satu-satunya pintu masuk.
+DirectoryIndex index.php
+Options -Indexes
+
+# Berkas pustaka tidak boleh diakses langsung lewat browser.
+<IfModule mod_authz_core.c>
+  <FilesMatch "^(db|skema|init)\.php$">
+    Require all denied
+  </FilesMatch>
+</IfModule>
+
+# Respons API tidak di-cache.
+<IfModule mod_headers.c>
+  Header set Cache-Control "no-store"
+</IfModule>

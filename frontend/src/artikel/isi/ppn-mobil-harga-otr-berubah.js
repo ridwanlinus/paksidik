@@ -1,0 +1,26 @@
+export default {
+  slug: 'ppn-mobil-harga-otr-berubah',
+  judul: "PPN mobil naik-turun: kenapa harga OTR berubah tiap kuartal",
+  jenis: 'mobil',
+  topik: 'Harga',
+  iso: '2026-10-09',
+  tanggal: '9 Oktober 2026',
+  ringkas:
+    'Beli bulan ini atau tunggu kuartal depan? Pertanyaan yang makin sulit dijawab karena aturan pajaknya ikut bergerak.',
+  isi: [
+    'Seorang pembaca mengirim pesan singkat: "Pak, saya sudah DP mobil, tapi diler bilang harga OTR naik minggu depan karena pajak. Ini benar atau cuma jualan?" Saya tidak bisa menjawab dengan tegas. Bukan karena tidak mau, tapi karena harga mobil di negara ini memang bergerak mengikuti aturan yang berubah lebih cepat daripada kemampuan konsumen memahaminya.',
+    { subjudul: "Kenapa harga OTR mobil berubah" },
+    'Dulu, membeli mobil itu urusan sederhana: pilih model, tawar, bayar. Sekarang, ada lapisan pajak pertambahan nilai, pajak penjualan barang mewah untuk kelas tertentu, aturan emisi, insentif kendaraan listrik, sampai kebijakan daerah soal pajak kendaraan bermotor. Masing-masing bisa berubah dan saling memengaruhi harga akhir.',
+    { subjudul: "Efek PPN naik-turun ke konsumen" },
+    'Efeknya, harga OTR bukan lagi angka mati. Ia bergerak seperti harga cabai. Ketika insentif diperpanjang, harga turun atau minimal tidak naik. Ketika insentif berakhir, harga naik dalam hitungan hari. Bagi yang membeli tepat di tengah perubahan, rasanya seperti ikut undian.',
+    'Saya pernah mengalaminya sendiri. Tahun lalu saya membantu adik membeli mobil keluarga. Kami sudah sepakat soal tipe dan warna. Dua hari sebelum tanda tangan, diler menelepon: harga naik tiga juta karena penyesuaian pajak. Kami tidak punya pilihan selain menerima, karena model yang sama di diler lain juga naik.',
+    'Yang membuat kesal, kenaikan itu tidak disertai penjelasan rinci. Konsumen hanya menerima kalimat "harga OTR menyesuaikan kebijakan pemerintah". Padahal yang ingin diketahui sederhana: berapa komponen pajaknya, berapa nilainya, dan apakah ada opsi varian lain yang tidak terkena.',
+    { subjudul: "Minta rincian harga mobil tertulis" },
+    'Saran praktis untuk menghadapi ini. Pertama, minta rincian harga tertulis: harga dasar, pajak, biaya administrasi, dan asuransi bila ada. Diler yang transparan akan memberikannya tanpa berdebat. Kedua, tanyakan masa berlaku penawaran. Kalau mereka bilang harga bisa berubah kapan saja, jangan buru-buru bayar DP besar.',
+    'Ketiga, pantau pengumuman resmi, bukan status WhatsApp sales. Perubahan pajak selalu diumumkan lewat kanal pemerintah dan biasanya diberitakan media. Kalau ada rencana perubahan, lebih baik menunggu satu-dua minggu daripada menyesal.',
+    { subjudul: "Dampak harga baru ke mobil bekas" },
+    'Ada juga sisi lain yang jarang dibahas: kenaikan harga baru langsung menekan harga mobil bekas. Ketika harga baru naik, mobil bekas satu-dua tahun ikut naik, karena menjadi alternatif. Sebaliknya, ketika ada diskon besar, harga bekas ikut jatuh. Jadi kalau Anda berencana menjual mobil dalam waktu dekat, perubahan pajak juga memengaruhi rencana itu.',
+    'Bagi saya, yang paling penting adalah berhenti memperlakukan mobil sebagai barang investasi. Pajak, insentif, dan diskon akan terus berubah. Yang bisa Anda kendalikan hanya dua: waktu membeli dan kesabaran menawar. Sisanya, ikuti saja aturan mainnya.',
+    'Jadi, apakah kenaikan harga minggu depan itu benar atau cuma jualan? Bisa dua-duanya. Yang pasti, jangan mengambil keputusan besar berdasarkan tekanan waktu yang dibuat orang lain. Mobil akan tetap ada bulan depan, dan kemungkinan besar harganya juga masih bisa dinegosiasikan.',
+  ],
+}

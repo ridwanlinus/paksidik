@@ -1,0 +1,28 @@
+export default {
+  slug: 'mpv-baris-ketiga-siksaan',
+  judul: "MPV tujuh penumpang: kenapa baris ketiga terasa menyiksa",
+  jenis: 'mobil',
+  topik: 'Keluarga',
+  iso: '2026-08-07',
+  tanggal: '7 Agustus 2026',
+  ringkas:
+    'Di brosur tertulis tujuh penumpang. Di kenyataan, dua orang di belakang bisa berdoa agar perjalanan cepat selesai.',
+  isi: [
+    'Liburan keluarga tahun lalu kami lakukan dengan MPV tujuh penumpang. Saya mengemudi, istri di samping, dua anak di baris kedua, dan mertua di baris ketiga. Perjalanan tiga jam. Sampai di tujuan, mertua saya turun dengan punggung pegal dan komentar singkat: "Mobilnya bagus, tapi belakangnya seperti naik angkutan."',
+    { subjudul: "Klaim 7 penumpang di brosur MPV" },
+    'Komentar itu jujur dan mewakili banyak orang. Hampir semua MPV mengklaim tujuh penumpang, tapi tidak semuanya dirancang untuk membuat penumpang ketiga nyaman dalam perjalanan jauh.',
+    { subjudul: "5 masalah baris ketiga MPV" },
+    'Masalah pertama, ruang kaki. Pada banyak MPV, baris ketiga dibuat dengan lantai yang tinggi dan ruang kaki terbatas. Penumpang dewasa harus duduk dengan lutut tertekuk. Untuk perjalanan lima belas menit, tidak masalah. Untuk tiga jam, lutut dan punggung mulai protes.',
+    'Masalah kedua, tinggi atap. Model dengan desain atap menurun ke belakang memberi kesan sporty, tapi mengurangi ruang kepala di baris ketiga. Penumpang setinggi seratus tujuh puluh sentimeter bisa kepalanya menyentuh plafon, apalagi kalau jalanan bergelombang.',
+    'Masalah ketiga, sirkulasi udara. Banyak MPV hanya punya blower AC di baris kedua. Baris ketiga sering kepanasan, terutama siang hari. Beberapa mobil menambahkan ventilasi di plafon, tapi tidak semua. Ini sederhana, tapi sangat memengaruhi kenyamanan.',
+    'Masalah keempat, akses masuk. Untuk mencapai baris ketiga, penumpang harus melipat kursi baris kedua. Pada beberapa mobil, prosesnya mudah. Pada yang lain, perlu tenaga dan cukup ruang di samping mobil. Kalau parkir di tempat sempit, ini merepotkan.',
+    'Masalah kelima, bagasi. Ketika baris ketiga dipakai, ruang bagasi sering tinggal sedikit. Cukup untuk dua tas kecil, tidak lebih. Kalau pergi berhari-hari dengan tujuh orang, bagasi atap atau rak tambahan menjadi keharusan.',
+    { subjudul: "Cara menyiasati baris ketiga sempit" },
+    'Lalu apa solusinya? Pertama, sesuaikan pemakaian. Kalau baris ketiga hanya dipakai sesekali, tidak masalah. Kalau dipakai rutin untuk orang dewasa, pertimbangkan MPV yang lebih besar atau kendaraan dengan konfigurasi kursi berbeda.',
+    'Kedua, tempatkan penumpang dengan bijak. Anak-anak atau orang bertubuh kecil lebih cocok di baris ketiga. Penumpang tertinggi sebaiknya di depan atau baris kedua, yang ruangnya lebih lega.',
+    { subjudul: "Yang perlu dicoba saat test drive MPV" },
+    'Ketiga, perhatikan detail saat test drive. Duduk di baris ketiga, bukan hanya melihat. Cek ruang kepala, ruang kaki, dan apakah ada hembusan AC. Buka-tutup kursi baris kedua untuk melihat seberapa mudah aksesnya.',
+    'Keempat, kalau sering membawa banyak penumpang, pertimbangkan aksesori seperti tirai surya dan kipas kecil. Tidak elegan, tapi membantu.',
+    'Kesimpulannya, angka tujuh penumpang di brosur bukan janji kenyamanan. MPV adalah kompromi antara ukuran, harga, dan kegunaan. Yang penting, Anda tahu komprominya sebelum membeli, bukan setelah mertua mengeluh di perjalanan pertama.',
+  ],
+}

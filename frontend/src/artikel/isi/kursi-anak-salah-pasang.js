@@ -1,0 +1,27 @@
+export default {
+  slug: 'kursi-anak-salah-pasang',
+  judul: "Kursi anak mobil: salah pasang hampir sama bahaya dengan tidak pakai",
+  jenis: 'mobil',
+  topik: 'Keselamatan',
+  iso: '2026-07-03',
+  tanggal: '3 Juli 2026',
+  ringkas:
+    'Membeli kursi anak mahal tidak ada gunanya kalau talinya kendor atau posisinya salah.',
+  isi: [
+    'Saya pernah melihat mobil dengan kursi anak yang dipasang menghadap ke depan, padahal anaknya masih balita. Kursinya mahal, mereknya terkenal. Tapi posisinya salah, dan talinya longgar. Kalau terjadi benturan, kursi itu tidak akan melindungi seperti seharusnya.',
+    'Kursi anak adalah salah satu alat keselamatan paling efektif di mobil, asal dipakai dengan benar. Masalahnya, banyak orang membeli dan memasangnya tanpa membaca petunjuk. Hasilnya, rasa aman tanpa perlindungan nyata.',
+    { subjudul: "Aturan usia dan ukuran kursi anak" },
+    'Aturan pertama, sesuaikan dengan usia dan ukuran anak. Bayi dan balita sebaiknya memakai kursi menghadap ke belakang selama mungkin, karena tulang leher mereka belum kuat menahan benturan depan. Anak yang lebih besar bisa memakai kursi menghadap ke depan atau booster, tergantung tinggi dan beratnya.',
+    { subjudul: "Posisi dan cara pasang kursi anak" },
+    'Aturan kedua, posisi. Kursi anak paling aman di baris kedua, bukan di baris ketiga yang sering lebih sempit. Hindari memasang di kursi depan, terutama karena airbag penumpang bisa melukai anak. Kalau terpaksa, nonaktifkan airbag-nya, tapi ini jarang disarankan.',
+    'Aturan ketiga, pemasangan. Gunakan sistem ISOFIX bila mobil dan kursi mendukung. Kalau memakai sabuk pengaman, pastikan sabuk melintas di jalur yang benar dan terkunci. Kursi tidak boleh bergeser lebih dari dua sentimeter saat digoyang di bagian pangkalnya.',
+    { subjudul: "Tali, jaket, dan kesalahan umum" },
+    'Aturan keempat, tali pengaman anak. Tali harus pas, tidak melilit, dan tidak kendor. Bagian dada harus berada di posisi yang benar, bukan di perut. Untuk bayi, tali harus berada di bawah bahu dan tidak menekan leher.',
+    'Aturan kelima, jangan memakai jaket tebal di bawah tali. Jaket membuat tali terasa kencang, tapi saat benturan, jaket memadat dan anak bisa terlepas. Hangatkan anak dengan selimut di atas tali, bukan di bawahnya.',
+    'Ada juga kesalahan umum lain: kursi yang terlalu lama dipakai melebihi batas berat, kursi bekas yang riwayat kecelakaannya tidak diketahui, dan kursi yang dipasang miring karena jok mobil tidak rata. Semua ini mengurangi perlindungan.',
+    'Untuk kursi bekas, hati-hati. Kursi yang pernah terlibat benturan mungkin sudah mengalami kerusakan internal yang tidak terlihat. Kalau tidak tahu riwayatnya, lebih baik membeli baru atau memastikan dari sumber terpercaya.',
+    { subjudul: "Cara memastikan kursi anak terpasang benar" },
+    'Saran praktis: luangkan waktu membaca buku petunjuk kursi dan manual mobil. Kalau perlu, minta bantuan petugas atau komunitas yang biasa memasang kursi anak. Beberapa diler dan organisasi keselamatan menyediakan pemeriksaan gratis.',
+    'Kesimpulannya, kursi anak bukan aksesori. Dia sistem keselamatan yang hanya bekerja bila dipasang benar. Membeli yang mahal tapi memasangnya asal-asalan sama saja membuang uang dan memberi rasa aman yang palsu.',
+  ],
+}

@@ -1,0 +1,26 @@
+export default {
+  slug: 'jual-motor-bekas-harga-tawar',
+  judul: "Jual motor bekas: 5 hal yang bikin harga tawarnya jatuh",
+  jenis: 'motor',
+  topik: 'Pasar',
+  iso: '2026-08-28',
+  tanggal: '28 Agustus 2026',
+  ringkas:
+    'Bukan kilometer yang paling menentukan, tapi kesan pertama saat calon pembeli melihat motor Anda.',
+  isi: [
+    'Saya pernah menjual motor tua. Iklannya sederhana, fotonya asal jepret di parkiran, dan saya pasang harga sesuai pasaran. Dua minggu tidak ada yang menghubungi. Setelah saya cuci, rapikan, dan foto ulang di siang hari, dalam tiga hari motornya laku dengan harga yang saya minta.',
+    'Pengalaman itu mengajarkan satu hal: pembeli motor bekas membeli kesan, bukan hanya mesin. Ada lima hal yang paling sering menjatuhkan harga tawar, dan semuanya bisa diperbaiki sebelum menjual.',
+    { subjudul: "5 hal yang membuat harga tawaran jatuh" },
+    'Pertama, motor kotor. Debu dan oli yang menempel membuat pembeli membayangkan perawatan yang buruk, walau mesinnya sehat. Cuci motor, bersihkan sela-sela mesin, dan gosok pelek. Biaya lima puluh ribu bisa menaikkan harga tawar ratusan ribu.',
+    'Kedua, dokumen tidak lengkap. BPKB, STNK, dan faktur harus ada. Pembeli serius akan menanyakan status pajak dan nama pemilik. Kalau nama di BPKB bukan nama Anda, siapkan surat kuasa atau jelaskan dengan transparan. Dokumen bermasalah membuat pembeli langsung mundur, atau menawar sangat rendah.',
+    'Ketiga, kelengkapan yang hilang. Kunci cadangan, buku manual, dan alat standar sering dianggap sepele. Padahal kelengkapan ini memberi kesan motor dirawat dengan baik. Kalau hilang, jujur saja dan jangan menjanjikan ada.',
+    'Keempat, ban dan komponen aus yang tidak diganti. Pembeli akan langsung melihat ban botak, rantai berkarat, atau lampu mati. Mereka akan menghitung sendiri biaya penggantian, lalu memotong harga lebih besar dari biaya sebenarnya. Mengganti ban sebelum menjual sering lebih menguntungkan.',
+    'Kelima, cerita yang tidak konsisten. Jangan mengaku motor jarang dipakai tapi STNK menunjukkan pajak menunggak dua tahun. Jangan bilang tidak pernah jatuh tapi stang bengkok. Pembeli berpengalaman akan memeriksa dan kehilangan kepercayaan. Sekali kepercayaan hilang, tawaran turun drastis.',
+    { subjudul: "Trik memotret dan memasang iklan motor" },
+    'Selain lima hal itu, ada beberapa trik kecil yang membantu. Foto di tempat terang dengan latar bersih, ambil semua sisi termasuk mesin dan odometer. Tulis kilometer apa adanya. Sebutkan servis terakhir dan komponen yang sudah diganti. Pembeli menghargai keterbukaan lebih dari klaim "mulus".',
+    'Soal harga, bandingkan dengan iklan serupa di kota Anda, bukan di kota lain yang pasarnya berbeda. Beri ruang tawar sekitar lima sampai sepuluh persen. Kalau harga Anda sudah pasaran dan motor bersih, jangan takut menolak tawaran terlalu rendah.',
+    { subjudul: "Hati-hati pembeli yang menekan harga" },
+    'Yang terakhir, hati-hati dengan pembeli yang memaksa cepat. Kadang mereka menekan dengan alasan "kalau tidak sekarang, besok saya beli yang lain". Anda tidak harus menerima. Motor yang layak akan tetap ada pembelinya.',
+    'Kesimpulannya, menjual motor bekas itu soal persiapan, bukan keberuntungan. Bersihkan, lengkapi dokumen, perbaiki yang murah, dan jujur. Sisanya, pasar akan menilai dengan sendirinya.',
+  ],
+}

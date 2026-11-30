@@ -1,0 +1,25 @@
+export default {
+  slug: 'biaya-punya-mobil-jakarta-ganjil-genap',
+  judul: "Biaya punya mobil di Jakarta: ganjil-genap sampai parkir",
+  jenis: 'mobil',
+  topik: 'Perkotaan',
+  iso: '2026-09-11',
+  tanggal: '11 September 2026',
+  ringkas:
+    'Cicilan bukan biaya terbesar. Parkir, bahan bakar, dan waktu yang hilang justru lebih menguras.',
+  isi: [
+    'Seorang rekan kantor akhirnya membeli mobil setelah dua tahun naik angkutan umum. Alasannya sederhana: capek. Tiga bulan kemudian dia mengeluh hal yang sama, tapi dengan alasan berbeda. Sekarang dia capek mencari parkir.',
+    'Ini cerita yang sering saya dengar. Mobil dianggap solusi kemacetan, padahal sering menjadi bagian dari masalahnya. Bukan karena mobilnya buruk, tapi karena biaya tersembunyi memakai mobil di kota besar jauh lebih besar daripada angka cicilan di brosur.',
+    { subjudul: "Rincian biaya punya mobil di Jakarta" },
+    'Mari kita hitung. Cicilan tentu yang pertama. Lalu bahan bakar. Dengan pemakaian empat puluh kilometer sehari dan konsumsi sepuluh kilometer per liter, biaya bahan bakar sebulan bisa mencapai satu juta rupiah, tergantung harga. Lalu tol bila melewati jalan berbayar, dan itu bisa empat ratus sampai enam ratus ribu sebulan.',
+    'Parkir adalah pos yang paling sering diabaikan. Parkir di kantor bisa satu sampai dua juta sebulan. Parkir di mal, restoran, dan tempat lain menambah ratusan ribu. Kalau Anda bekerja di kawasan padat, parkir bisa lebih mahal daripada bahan bakar.',
+    { subjudul: "Biaya parkir dan ganjil-genap" },
+    'Belum lagi perawatan. Servis berkala, pajak tahunan, asuransi, dan penggantian komponen. Untuk mobil berumur di atas lima tahun, biaya perawatan naik karena komponen mulai aus. Saya mencatat pengeluaran mobil saya selama setahun, dan angka perawatannya hampir setara dengan dua bulan cicilan.',
+    'Ada juga biaya yang tidak berbentuk uang: waktu. Di Jakarta, perjalanan yang seharusnya tiga puluh menit bisa menjadi sembilan puluh menit. Ganjil-genap menambah lapisan lain: kalau nomor Anda tidak sesuai hari, Anda harus menyesuaikan jadwal atau memilih jalan alternatif yang tidak kalah macet. Salah satu teman bahkan mengganti mobil bukan karena rusak, tapi karena ingin nomor plat yang bisa masuk setiap hari.',
+    'Lalu bagaimana? Saya tidak akan menyarankan semua orang berhenti memakai mobil. Ada kondisi di mana mobil memang dibutuhkan: membawa anak kecil, orang tua sakit, atau pekerjaan yang menuntut mobilitas tinggi. Yang saya sarankan adalah menghitung dengan jujur sebelum membeli.',
+    { subjudul: "Cara menekan biaya mobil di Jakarta" },
+    'Coba hitung total biaya kepemilikan selama sebulan: cicilan, bahan bakar, tol, parkir, dan sisihkan dana perawatan. Bandingkan dengan biaya transportasi umum plus ojek online untuk rute yang sama. Kalau selisihnya besar dan Anda tidak benar-benar membutuhkan mobil, mungkin uangnya lebih baik dipakai untuk hal lain.',
+    'Kalau tetap memilih mobil, ada beberapa cara menekan biaya. Pilih kendaraan yang konsumsi bahan bakarnya wajar, jangan yang paling besar hanya karena tampilan. Cari parkir langganan bulanan. Gabungkan perjalanan dalam satu rute. Dan yang paling penting, rawat mobil dengan disiplin, karena perawatan yang tertunda selalu lebih mahal.',
+    'Kesimpulannya, mobil di Jakarta bukan sekadar alat transportasi, tapi komitmen finansial. Bagi sebagian orang, itu layak. Bagi sebagian lain, tidak. Yang salah bukan memiliki mobil, tapi memilikinya tanpa tahu berapa sebenarnya biayanya.',
+  ],
+}

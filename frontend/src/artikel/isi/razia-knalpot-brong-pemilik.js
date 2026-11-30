@@ -1,0 +1,25 @@
+export default {
+  slug: 'razia-knalpot-brong-pemilik',
+  judul: "Razia knalpot brong: cerita pemilik yang kena tilang dan tidak kapok",
+  jenis: 'motor',
+  topik: 'Regulasi',
+  iso: '2026-11-06',
+  tanggal: '6 November 2026',
+  ringkas:
+    'Suaranya bikin bangga di gang, tapi di jalan raya dia jadi alasan untuk diberhentikan.',
+  isi: [
+    'Sabtu malam saya duduk di pos ronda, menemani tetangga yang sedang jaga. Dari ujung jalan terdengar suara motor yang jelas bukan standar pabrik. Tetangga saya langsung berkomentar, "Itu si Andi, pasti habis servis." Lima menit kemudian Andi muncul, jenggotnya masih berdebu, dan mulai bercerita soal razia di perempatan dekat pasar.',
+    { subjudul: "Kenapa knalpot brong kena tilang" },
+    'Dia kena tilang. Bukan karena tidak punya SIM, bukan karena tidak pakai helm. Karena knalpotnya. Andi mengaku sudah tahu risikonya, tapi tetap memakai knalpot aftermarket itu karena menurutnya motor jadi lebih responsif. Saya tanya, responsif di bagian mana? Dia jawab, "Ya pokoknya enak." Jawaban yang jujur, walau tidak menjelaskan apa pun.',
+    'Soal knalpot sebenarnya sederhana. Pabrikan mendesain sistem pembuangan untuk tiga hal sekaligus: meredam suara, mengatur aliran gas buang, dan memenuhi standar emisi. Ketika knalpot diganti dengan model yang lebih terbuka, aliran gas buang jadi lebih lancar, suara naik, dan pada beberapa motor, tenaga di putaran atas sedikit bertambah. Tapi tenaga di putaran bawah sering justru berkurang, karena tekanan balik yang dibutuhkan mesin hilang.',
+    { subjudul: "Kebisingan knalpot bukan cuma selera" },
+    'Yang sering tidak disadari, kebisingan bukan cuma soal selera. Ada batas suara yang diatur, dan ada alasan kesehatan. Suara di atas ambang tertentu dalam waktu lama bisa mengganggu pendengaran, terutama bagi pengendara sendiri yang duduk paling dekat dengan sumber suara. Saya pernah mengukur dengan aplikasi sederhana, dan hasilnya memang jauh di atas knalpot standar. Aplikasi bukan alat ukur resmi, tapi cukup untuk menunjukkan bedanya.',
+    { subjudul: "Kenapa knalpot brong tetap dipakai" },
+    'Lalu kenapa masih banyak yang memakai? Karena murah, karena mudah dipasang sendiri, dan karena ada rasa berbeda saat berkendara. Motor yang suaranya lebih keras terasa lebih "hidup". Ini soal persepsi, bukan performa. Dan di usia muda, persepsi sering menang atas pertimbangan.',
+    'Masalahnya, kenyamanan orang lain ikut dibayar. Saya pernah tinggal di rumah yang berhadapan langsung dengan jalan kampung. Setiap subuh, ada saja motor dengan knalpot terbuka yang lewat. Tidur jadi terpotong. Kalau ada ibu dengan bayi atau orang sakit di rumah, gangguannya bukan lagi soal suara, tapi soal istirahat yang hilang.',
+    'Adapun soal klaim "motor jadi lebih bertenaga", mari kita jujur. Pada motor harian 110 sampai 150 cc, mengganti knalpot tanpa menyetel ulang sistem bahan bakar dan pengapian jarang memberi tambahan tenaga yang berarti. Yang berubah biasanya suara dan sensasi. Kalau ingin tenaga naik, jalurnya bukan knalpot, melainkan perawatan rutin: filter udara bersih, busi segar, oli sesuai spesifikasi, dan tekanan ban yang benar.',
+    { subjudul: "Knalpot aftermarket yang lebih aman" },
+    'Bagi yang tetap ingin tampil beda, ada jalan tengah. Knalpot aftermarket dengan peredam yang masih memenuhi batas suara, atau sekadar mengganti ujung knalpot tanpa membuang peredam utama. Tampilan bisa berubah, tetangga tetap bisa tidur. Kalau tujuannya hanya suara keras, siap-siap saja berurusan dengan razia, dan itu bukan soal sial, itu konsekuensi.',
+    'Andi sendiri kemarin bilang akan mengganti knalpotnya kembali ke standar, setidaknya sampai suasana hatinya soal tilang reda. Saya tidak yakin dia akan menepati. Tapi setidaknya dia sekarang tahu bahwa suara keras bukan tanda motor sehat, dan bahwa jalan raya bukan panggung pamer.',
+  ],
+}

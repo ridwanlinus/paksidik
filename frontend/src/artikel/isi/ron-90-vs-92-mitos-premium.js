@@ -1,0 +1,26 @@
+export default {
+  slug: 'ron-90-vs-92-mitos-premium',
+  judul: "RON 90 atau 92: mitos \"mobil murah cukup bensin murah\"",
+  jenis: 'mobil',
+  topik: 'Bahan bakar',
+  iso: '2026-10-16',
+  tanggal: '16 Oktober 2026',
+  ringkas:
+    'Selisih harga per liter terlihat kecil. Yang tidak terlihat adalah biaya membersihkan ruang bakar lima tahun kemudian.',
+  isi: [
+    'Di SPBU dekat rumah, saya sering mengantre di belakang mobil-mobil kecil yang mengisi bahan bakar oktan rendah. Tidak ada yang salah dengan itu. Yang menarik justru komentar kasirnya suatu hari: "Banyak yang bilang, mobil murah tidak perlu bensin mahal." Kalimat itu sederhana, tapi menyimpan satu miskonsepsi yang mahal.',
+    { subjudul: "Apa arti angka oktan RON" },
+    'Mari kita mulai dari dasar. Angka oktan menunjukkan ketahanan bahan bakar terhadap ketukan atau knocking. Mesin dengan rasio kompresi tinggi membutuhkan oktan lebih tinggi agar pembakaran tidak terjadi terlalu dini. Kalau mesin berkompresi tinggi diisi oktan rendah, sensor ketukan akan menyesuaikan waktu pengapian, dan tenaga bisa berkurang. Kalau mesin berkompresi rendah diisi oktan tinggi, biasanya tidak ada kerusakan, hanya tidak ada manfaat besar.',
+    'Artinya, aturan pertama sebenarnya sederhana: ikuti buku manual. Pabrikan sudah menghitung kebutuhan mesin. Kalau manual menuliskan oktan 92 minimum, jangan mengisi 90 hanya karena lebih murah. Kalau manual membolehkan 90, tidak perlu memaksakan yang lebih mahal.',
+    { subjudul: "Kenapa bensin oktan tinggi terasa lebih enak" },
+    'Lalu kenapa banyak orang merasa mobilnya lebih enak dengan oktan tinggi? Sebagian karena efek pembersih aditif. Bahan bakar dengan oktan lebih tinggi biasanya mengandung paket aditif yang lebih lengkap, yang membantu menjaga kebersihan injektor dan ruang bakar. Efeknya tidak instan, tapi terasa setelah beberapa ribu kilometer. Sebagian lagi karena efek plasebo. Saya pernah ikut uji buta sederhana dengan teman, dan sebagian besar tidak bisa menebak bahan bakar mana yang dipakai.',
+    'Yang benar-benar berdampak justru kebersihan sistem bahan bakar. Mesin injeksi modern sangat sensitif terhadap endapan di ujung injektor. Kalau endapan menumpuk, semprotan bahan bakar tidak merata, pembakaran jadi tidak efisien, dan konsumsi bahan bakar memburuk. Ini yang membuat mobil terasa "loyo" padahal tidak ada kerusakan.',
+    { subjudul: "Jadi, mobil murah cukup bensin murah?" },
+    'Jadi, apakah mobil murah cukup bensin murah? Jawabannya: tergantung apa yang tertulis di manual, dan bagaimana kondisi mesinnya. Untuk mesin kecil dengan kompresi rendah yang dipakai harian, oktan rendah sesuai spesifikasi tidak masalah. Untuk mesin dengan kompresi lebih tinggi atau turbo, oktan rendah bisa mempercepat penumpukan kerak dan menurunkan tenaga.',
+    'Bagi saya pribadi, ada jalan tengah yang lebih hemat. Isi bahan bakar sesuai spesifikasi, tapi setiap beberapa ribu kilometer gunakan bahan bakar dengan aditif pembersih atau tambahkan sendiri secara berkala. Biayanya jauh lebih kecil daripada servis injektor atau membersihkan ruang bakar.',
+    'Yang perlu dihindari justru kebiasaan berganti-ganti merek tanpa alasan, atau mengisi bahan bakar di tempat yang kualitasnya tidak jelas. Air dan kotoran di tangki penyimpanan bisa lebih merusak daripada selisih oktan satu angka.',
+    { subjudul: "Catatan konsumsi bahan bakar" },
+    'Catatan lain, soal konsumsi. Saya mencatat pemakaian dua mobil berbeda selama sebulan dengan dua jenis bahan bakar. Selisih konsumsinya kurang dari lima persen, dan itu pun bisa berasal dari rute serta gaya mengemudi. Klaim penghematan besar dari bahan bakar oktan tinggi lebih sering berasal dari cara mengemudi yang ikut berubah setelah mengisi bahan bakar mahal.',
+    'Kesimpulannya, jangan percaya mitos, tapi juga jangan boros. Baca manual, rawat mesin, dan isi bahan bakar di tempat yang terpercaya. Mobil murah tetap butuh bahan bakar yang sesuai, bukan yang paling murah atau paling mahal.',
+  ],
+}

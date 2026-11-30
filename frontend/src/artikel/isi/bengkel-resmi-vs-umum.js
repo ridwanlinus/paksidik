@@ -1,0 +1,26 @@
+export default {
+  slug: 'bengkel-resmi-vs-umum',
+  judul: "Servis di bengkel resmi vs bengkel umum: selisih biayanya sepadan?",
+  jenis: 'mobil',
+  topik: 'Perawatan',
+  iso: '2026-08-14',
+  tanggal: '14 Agustus 2026',
+  ringkas:
+    'Bengkel resmi lebih mahal, tapi tidak selalu lebih baik. Bengkel umum lebih murah, tapi tidak selalu lebih teliti.',
+  isi: [
+    'Saya punya dua bengkel langganan. Yang pertama bengkel resmi, tempat saya servis rutin selama mobil masih garansi. Yang kedua bengkel umum di dekat rumah, tempat saya mampir kalau ada keluhan kecil. Dua-duanya pernah membuat saya senang, dan dua-duanya pernah membuat saya kesal.',
+    { subjudul: "Selisih biaya servis bengkel resmi dan umum" },
+    'Perbedaan pertama tentu biaya. Bengkel resmi memakai suku cadang asli dengan harga resmi, dan tarif jasanya lebih tinggi. Bengkel umum bisa memakai suku cadang aftermarket dengan harga lebih murah. Untuk servis berkala sederhana, selisihnya bisa mencapai tiga puluh sampai lima puluh persen.',
+    { subjudul: "Alat diagnostik dan pengalaman mekanik" },
+    'Perbedaan kedua, kelengkapan alat dan diagnostik. Bengkel resmi punya alat pemindai yang sesuai dengan mobil Anda, prosedur resmi, dan mekanik yang dilatih pabrikan. Untuk mobil modern yang penuh elektronik, ini nilai nyata. Bengkel umum yang baik juga punya alat pemindai, tapi tidak selalu selengkap itu.',
+    'Perbedaan ketiga, kecepatan dan kenyamanan. Bengkel resmi biasanya punya ruang tunggu, catatan servis lengkap, dan sistem antrean. Bengkel umum lebih cepat, lebih akrab, dan sering bisa dikerjakan sambil Anda menunggu. Kalau Anda butuh cepat, bengkel umum sering lebih praktis.',
+    { subjudul: "Transparansi dan garansi pekerjaan bengkel" },
+    'Perbedaan keempat, transparansi. Ini bukan soal resmi atau umum, tapi soal orangnya. Ada bengkel resmi yang menyarankan penggantian komponen yang belum perlu. Ada bengkel umum yang mengganti oli lalu bilang kampas rem masih bagus, padahal sudah tipis. Yang penting, minta komponen lama ditunjukkan.',
+    'Perbedaan kelima, garansi pekerjaan. Bengkel resmi umumnya memberi garansi atas jasa dan suku cadang. Bengkel umum kadang memberi garansi tidak tertulis, atau tidak sama sekali. Untuk pekerjaan besar seperti turun mesin, ini penting.',
+    'Jadi mana yang lebih baik? Untuk mobil yang masih dalam masa garansi, saya sarankan tetap di bengkel resmi. Kalau ada masalah, garansi bisa hangus bila servis dilakukan di luar jaringan resmi. Setelah garansi habis, pilihan terbuka, asal Anda menemukan bengkel umum yang benar-benar paham mobil Anda.',
+    'Cara menilai bengkel umum: lihat kebersihan tempat, tanyakan pengalaman mekanik dengan merek mobil Anda, minta estimasi tertulis sebelum pekerjaan dimulai, dan minta komponen lama ditunjukkan. Bengkel yang baik tidak keberatan dengan semua itu.',
+    { subjudul: "Kapan sebaiknya ke bengkel spesialis" },
+    'Untuk pekerjaan tertentu, bengkel spesialis bisa lebih baik daripada keduanya. Misalnya spesialis transmisi otomatis, spesialis AC, atau spesialis kelistrikan. Mereka sering lebih berpengalaman pada satu bidang daripada bengkel serba bisa.',
+    'Kesimpulannya, jangan memilih bengkel berdasarkan status resmi atau harga termurah. Pilih berdasarkan kebutuhan, transparansi, dan rekam jejak. Mobil yang dirawat di bengkel sederhana tapi jujur bisa lebih sehat daripada mobil yang rutin ke bengkel resmi tapi selalu ditawari penggantian yang tidak perlu.',
+  ],
+}

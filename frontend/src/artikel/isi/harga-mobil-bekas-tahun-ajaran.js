@@ -1,0 +1,25 @@
+export default {
+  slug: 'harga-mobil-bekas-tahun-ajaran',
+  judul: "Harga mobil bekas jelang tahun ajaran: kapan waktu terbaik membeli?",
+  jenis: 'mobil',
+  topik: 'Mobil bekas',
+  iso: '2026-06-19',
+  tanggal: '19 Juni 2026',
+  ringkas:
+    'Permintaan naik saat orang butuh kendaraan antar sekolah. Paling mahal bukan selalu yang paling dicari.',
+  isi: [
+    'Setiap Mei dan Juni, saya menerima pesan yang sama dari beberapa teman: "Mobil bekas sekarang kok mahal?" Alasannya sederhana. Tahun ajaran baru membuat banyak keluarga mencari kendaraan tambahan untuk antar jemput anak sekolah.',
+    { subjudul: "Kenapa harga mobil bekas naik jelang tahun ajaran" },
+    'Permintaan naik, penawaran tetap, harga bergerak. Mobil keluarga kecil dan MPV menjadi paling dicari. Di kota-kota dengan transportasi umum terbatas, kenaikan bisa terasa cukup signifikan.',
+    'Tapi tidak semua segmen naik. Mobil bertipe besar, boros bahan bakar, atau varian dengan biaya perawatan tinggi cenderung tetap, bahkan turun. Pembeli pada musim ini biasanya keluarga muda dengan anggaran terbatas dan kebutuhan praktis.',
+    { subjudul: "Strategi membeli mobil bekas saat musim ramai" },
+    'Kalau Anda ingin membeli, ada beberapa strategi. Pertama, beli sebelum musim puncak, misalnya Februari sampai April. Pilihan lebih banyak, harga lebih tenang, meski waktu persiapan lebih panjang.',
+    'Kedua, jangan terpaku pada model paling populer. Mobil yang kurang populer sering punya kualitas serupa dengan harga lebih rendah, hanya karena tidak banyak dicari. Selama ketersediaan suku cadangnya terjamin, ini bisa jadi peluang.',
+    'Ketiga, perhatikan biaya kepemilikan, bukan hanya harga beli. Mobil tua dengan harga murah bisa menjadi mahal dalam setahun pertama karena perbaikan. Hitung juga pajak dan asuransi.',
+    'Keempat, periksa riwayat kendaraan dengan teliti. Pada musim ramai, pembeli cenderung terburu-buru dan kurang teliti. Penjual yang tahu hal ini bisa mengambil kesempatan. Bawa mekanik dan luangkan waktu.',
+    'Kelima, siapkan pembiayaan lebih awal. Kalau membeli dengan kredit, proses persetujuan butuh waktu. Saat menemukan unit yang tepat, Anda tidak ingin kehilangan karena pengajuan belum disetujui.',
+    { subjudul: "Tips menjual mobil bekas di musim ini" },
+    'Untuk yang menjual, musim ini adalah waktu yang baik. Bersihkan mobil, siapkan dokumen, dan pasang harga sesuai pasaran. Jangan terlalu serakah, karena pembeli pada musim ini punya banyak pilihan.',
+    'Kesimpulannya, tahun ajaran baru memang menggerakkan pasar. Tapi keputusan membeli tidak boleh hanya mengikuti musim. Kebutuhan dan anggaran tetap yang utama. Kalau memang butuh, beli dengan teliti. Kalau tidak mendesak, tunggu sampai pasar tenang.',
+  ],
+}

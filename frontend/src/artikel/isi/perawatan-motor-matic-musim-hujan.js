@@ -1,0 +1,26 @@
+export default {
+  slug: 'perawatan-motor-matic-musim-hujan',
+  judul: "Motor matic di musim hujan: 3 hal yang paling sering dilupakan",
+  jenis: 'motor',
+  topik: 'Perawatan',
+  iso: '2026-10-23',
+  tanggal: '23 Oktober 2026',
+  ringkas:
+    'Bukan mesin yang pertama bermasalah saat hujan, tapi rem, ban, dan sokbreker yang diabaikan.',
+  isi: [
+    'Setiap awal musim hujan, bengkel langganan saya penuh. Antreannya bukan motor yang mesinnya rusak, tapi motor yang remnya blong, bannya licin, dan lampunya redup. Pemiliknya baru sadar setelah kejadian. Saya termasuk yang pernah mengalaminya: rem belakang saya kalah di turunan basah, dan sepeda motor berhenti dengan bantuan pagar tetangga.',
+    'Kejadian itu mengajarkan satu hal: musim hujan bukan waktu untuk menunda perawatan. Ada tiga bagian yang paling sering dilupakan, dan semuanya berhubungan langsung dengan keselamatan.',
+    { subjudul: "Rem dan ban motor matic di musim hujan" },
+    'Pertama, rem. Pada motor matic, rem depan biasanya cakram dan rem belakang bisa cakram atau tromol. Air dan lumpur mempercepat aus kampas rem, dan yang lebih berbahaya, membuat rem terasa "menggigit" di awal lalu blong. Gejalanya sederhana: tuas terasa lebih dalam, atau suara berdecit saat dipakai. Jangan tunggu sampai bunyi kasar. Periksa ketebalan kampas dan kualitas minyak rem setiap dua bulan selama musim hujan.',
+    'Kedua, ban. Ini yang paling sering diabaikan karena bentuknya masih terlihat bagus. Padahal karet ban menua, tapak menipis, dan tekanan angin berubah mengikuti suhu. Ban yang sudah aus akan kesulitan membuang air, dan aquaplaning bukan cuma terjadi pada mobil. Saya selalu menyarankan mengganti ban sebelum indikator aus habis, bukan sesudah. Selisih biayanya kecil, selisih risikonya besar.',
+    { subjudul: "Sokbreker dan bearing saat hujan" },
+    'Ketiga, sokbreker dan bearing. Jalan berlubang yang terisi air membuat suspensi bekerja jauh lebih keras. Kalau sokbreker sudah lelah, motor akan memantul berlebihan saat melewati lubang, dan ban kehilangan kontak dengan aspal. Ditambah bearing roda yang kemasukan air, bunyinya berubah jadi mendengung. Cek dengan mengangkat roda dan memutar, dengarkan suaranya.',
+    { subjudul: "Kebiasaan setelah menerjang genangan" },
+    'Selain tiga hal itu, ada beberapa kebiasaan kecil yang membantu. Setelah menerjang genangan, jangan langsung memarkir motor. Biarkan mesin menyala sebentar dan pompa rem beberapa kali untuk mengeringkan kampas. Bersihkan rantai dan beri pelumas, karena air mempercepat karat. Kalau motor memakai CVT, periksa kondisi rumah roller secara berkala, karena air dan debu bisa membuat akselerasi tersendat.',
+    'Soal kelistrikan, periksa lampu depan dan belakang. Hujan mengurangi jarak pandang, dan lampu yang redup membuat Anda sulit dilihat. Kalau sudah bertahun-tahun memakai bohlam halogen, mengganti ke LED yang sesuai standar bisa membantu, asal tidak menyilaukan pengendara lain.',
+    'Yang juga penting, jangan memakai jas hujan yang menutupi lampu dan spion. Saya sering melihat pengendara dengan jas hujan longgar yang tertiup angin sampai menutupi lampu belakang. Itu berbahaya untuk diri sendiri dan orang di belakang.',
+    { subjudul: "Kecepatan tetap penentu keselamatan" },
+    'Terakhir, soal kecepatan. Semua perawatan tadi tidak ada artinya kalau tetap melaju seperti di jalan kering. Jarak pengereman di aspal basah bisa dua kali lipat. Beri ruang lebih, jangan menempel, dan jangan mengandalkan klakson sebagai pengganti rem.',
+    'Musim hujan memang merepotkan. Tapi dengan tiga pemeriksaan sederhana, rem, ban, dan sokbreker, risiko terbesar bisa ditekan. Biaya servis satu jam jauh lebih murah daripada biaya rumah sakit atau perbaikan bodi. Dan pagar tetangga saya masih belum diperbaiki sampai sekarang.',
+  ],
+}

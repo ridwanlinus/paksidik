@@ -1,0 +1,26 @@
+export default {
+  slug: 'bensin-campur-vs-injeksi-mitos',
+  judul: "Bensin campur di motor injeksi: mitos irit yang bikin mesin rusak",
+  jenis: 'motor',
+  topik: 'Bahan bakar',
+  iso: '2026-08-07',
+  tanggal: '7 Agustus 2026',
+  ringkas:
+    'Menambah oli ke bensin bukan cara menghemat, tapi cara mempercepat kerusakan injektor dan busi.',
+  isi: [
+    'Di warung dekat rumah, ada bapak-bapak yang selalu menyarankan hal yang sama setiap kali ada motor baru: "Campur sedikit oli ke bensin, biar mesin awet dan irit." Saran itu disampaikan dengan penuh keyakinan, karena katanya sudah dipraktikkan sejak zaman motor dua tak.',
+    { subjudul: "Beda motor 2-tak dan 4-tak soal oli" },
+    'Masalahnya, motor dua tak dan motor empat tak bekerja dengan cara berbeda. Pada motor dua tak, oli memang dicampur ke bahan bakar karena tidak ada sistem pelumasan terpisah. Pada motor empat tak, oli bersirkulasi di dalam mesin, dan bahan bakar tidak perlu dilumasi.',
+    'Kalau oli dicampur ke bensin pada motor empat tak, oli tidak terbakar sempurna. Sisa pembakarannya menempel di ruang bakar, klep, busi, dan injektor. Dalam jangka pendek, mungkin tidak terasa. Dalam jangka panjang, kerak menumpuk, aliran bahan bakar terganggu, dan performa menurun.',
+    { subjudul: "Kenapa motor injeksi paling dirugikan" },
+    'Pada motor injeksi, risikonya lebih besar. Injektor memiliki lubang sangat kecil. Oli yang bercampur bahan bakar bisa menyumbat lubang itu. Kalau sudah tersumbat, semprotan bahan bakar tidak merata, mesin jadi sulit dinyalakan atau tersendat. Biaya membersihkan injektor tidak murah.',
+    'Lalu kenapa mitos ini bertahan? Karena dulu banyak motor dua tak, dan campuran oli memang bagian dari perawatan. Kebiasaan itu terbawa ke generasi berikutnya tanpa memahami perbedaan teknologinya. Ditambah lagi, efek jangka pendeknya kadang terasa halus, sehingga orang mengira ada manfaat.',
+    'Selain itu, ada juga mitos bahwa bensin campur membuat mesin lebih senyap. Efeknya mungkin ada, karena oli menambah pelumasan di bagian atas silinder. Tapi efek itu dibayar dengan kerak dan polusi. Untuk motor modern dengan katalis, sisa oli justru bisa merusak katalis.',
+    { subjudul: "Bahan bakar yang benar untuk motor 4-tak" },
+    'Yang benar untuk motor empat tak: gunakan bensin sesuai spesifikasi oktan, ganti oli mesin secara berkala, dan rawat filter udara. Kalau ingin mesin lebih halus, gunakan oli berkualitas sesuai standar, bukan mencampurnya ke bahan bakar.',
+    'Untuk motor tua yang masih karburator dan sudah aus, sebagian orang menambahkan sedikit oli untuk mengurangi suara mesin. Ini praktik darurat, bukan solusi. Kalau mesin sudah aus, perbaiki, bukan menutupinya dengan campuran.',
+    { subjudul: "Hasil uji konsumsi bensin campur" },
+    'Saya pernah mencoba membandingkan konsumsi bahan bakar motor dengan dan tanpa campuran oli, sekadar untuk membuktikan pada diri sendiri. Hasilnya tidak ada perbedaan berarti. Yang berubah hanya warna asap dan bau knalpot. Tidak ada penghematan.',
+    'Kesimpulannya, mitos bensin campur adalah warisan dari teknologi lama yang tidak berlaku untuk motor sekarang. Kalau ada yang menyarankan, tanyakan dulu motornya dua tak atau empat tak. Kalau empat tak, saran itu sebaiknya diabaikan.',
+  ],
+}

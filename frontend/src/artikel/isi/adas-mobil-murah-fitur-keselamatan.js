@@ -1,0 +1,27 @@
+export default {
+  slug: 'adas-mobil-murah-fitur-keselamatan',
+  judul: "ADAS di mobil murah: fitur keselamatan atau cuma bahan jualan?",
+  jenis: 'mobil',
+  topik: 'Teknologi',
+  iso: '2026-10-02',
+  tanggal: '2 Oktober 2026',
+  ringkas:
+    'Sensor makin murah, kamera makin tajam. Tapi tidak semua yang berlabel ADAS bekerja sebaik namanya.',
+  isi: [
+    'Saya pertama kali mencoba mobil dengan fitur pengereman otomatis beberapa tahun lalu. Saat itu fitur ini hanya ada di mobil kelas atas. Sekarang, mobil seharga dua ratus juta pun mengklaim punya sistem serupa. Dalam brosur, namanya keren: forward collision warning, lane keeping assist, adaptive cruise control.',
+    'Pertanyaan yang wajar: apakah fitur-fitur ini benar-benar bekerja, atau hanya tempelan untuk membuat brosur lebih tebal?',
+    { subjudul: "Sensor dan kalibrasi menentukan kinerja ADAS" },
+    'Jawabannya: tergantung. Ada dua hal yang menentukan, yaitu jenis sensor dan cara pabrikan menyetelnya. Mobil dengan kamera tunggal bisa mendeteksi kendaraan di depan, tapi performanya menurun saat hujan lebat, kabut, atau cahaya rendah. Mobil dengan radar plus kamera biasanya lebih konsisten.',
+    'Saya sempat menguji satu mobil murah dengan fitur peringatan tabrakan di jalan tol saat hujan sore. Sensor sempat memberi peringatan palsu ketika melewati jembatan layang, karena bayangan dianggap objek. Sebaliknya, saat ada truk berhenti mendadak di lajur, sistem bereaksi cukup cepat. Jadi bukan tidak berguna, tapi tidak bisa diandalkan sepenuhnya.',
+    { subjudul: "Fitur ADAS yang paling sering dikeluhkan" },
+    'Yang paling sering dikeluhkan adalah lane keeping assist. Pada jalan dengan marka pudar, sistem bisa bingung dan justru mengoreksi setir ke arah yang salah. Saya pernah merasakannya di jalan tol yang sedang diperbaiki. Setir terasa "menarik" pelan ke kanan, padahal marka di kiri masih jelas. Kalau pengemudi tidak waspada, ini bisa mengejutkan.',
+    'Lalu adaptive cruise control. Fitur ini enak sekali untuk perjalanan jauh. Mobil mengikuti kecepatan kendaraan di depan secara otomatis. Tapi di lalu lintas Indonesia yang sering diselip motor, sistem akan terus mengerem dan melambat. Hasilnya, mobil jadi tersendat dan pengemudi di belakang mengira kita sedang mengerem mendadak.',
+    'Kesimpulan saya bukan menolak teknologi ini. Fitur-fitur ini menyelamatkan nyawa ketika bekerja, dan diam ketika tidak bekerja. Masalahnya, banyak pembeli menganggapnya sebagai pengganti kewaspadaan. Itu keliru. Sistem ini setara asisten yang bisa salah, bukan pengemudi otomatis.',
+    { subjudul: "Tips memilih mobil murah ber-ADAS" },
+    'Saran untuk calon pembeli: jangan tertipu daftar fitur. Tanyakan detailnya, apakah memakai kamera saja atau kamera plus radar, apakah ada pengereman otomatis sampai berhenti, dan pada kecepatan berapa fitur itu aktif. Beberapa sistem hanya bekerja di atas enam puluh kilometer per jam, sehingga tidak berguna di dalam kota.',
+    'Lalu uji sendiri saat test drive. Coba di jalan dengan marka jelas, lalu di jalan dengan marka pudar. Coba saat hujan ringan. Perhatikan apakah sistem memberi peringatan berlebihan atau justru diam saat seharusnya bereaksi.',
+    { subjudul: "Urutan prioritas keselamatan berkendara" },
+    'Bagi saya, urutan prioritas keselamatan tetap sama: sabuk pengaman, rem yang sehat, ban yang layak, lalu fitur elektronik. ADAS itu lapisan tambahan, bukan fondasi. Mobil murah dengan ADAS seadanya tapi ban botak tetap lebih berbahaya daripada mobil tanpa ADAS dengan pengemudi yang fokus.',
+    'Teknologi ini akan terus membaik dan makin murah. Bagus. Tapi sampai sistemnya benar-benar bisa diandalkan di jalan kita, mata dan tangan pengemudi tetap jadi alat keselamatan utama.',
+  ],
+}

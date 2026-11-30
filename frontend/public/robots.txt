@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /administrator
+
+Sitemap: https://lease.najco.id/sitemap.xml

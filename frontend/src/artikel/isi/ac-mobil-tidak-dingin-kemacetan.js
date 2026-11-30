@@ -1,0 +1,25 @@
+export default {
+  slug: 'ac-mobil-tidak-dingin-kemacetan',
+  judul: "AC mobil tidak dingin saat macet: 5 penyebab dan cara mengatasinya",
+  jenis: 'mobil',
+  topik: 'Perawatan',
+  iso: '2026-07-24',
+  tanggal: '24 Juli 2026',
+  ringkas:
+    'AC yang dingin di jalan tol tapi hangat di kemacetan hampir selalu soal aliran udara ke kondensor.',
+  isi: [
+    'Kejadiannya selalu sama. Pagi-pagi AC mobil terasa dingin, enak sekali. Begitu masuk kemacetan, mulai terasa hangat. Setelah keluar dari macet dan melaju, dinginnya kembali. Seorang teman sampai menyimpulkan, "AC mobil saya benci macet."',
+    'Sebenarnya bukan benci macet. Sistem AC mobil bekerja dengan memindahkan panas dari kabin ke luar melalui kondensor, yang letaknya di depan radiator. Panas itu harus dibuang oleh aliran udara. Saat mobil melaju, udara mengalir deras. Saat macet, pendinginan bergantung pada kipas elektrik dan sirkulasi udara di ruang mesin.',
+    { subjudul: "Penyebab AC mobil tidak dingin saat macet" },
+    'Kalau kondensor kotor, tertutup debu, atau terhalang, panas tidak terbuang dengan baik. Tekanan di sistem naik, dan AC mengurangi kinerjanya untuk melindungi kompresor. Hasilnya, dingin berkurang justru saat Anda paling membutuhkannya.',
+    { subjudul: "5 penyebab yang paling sering terjadi" },
+    'Penyebab paling umum adalah kondensor yang tertutup kotoran. Debu jalan, serangga, dan daun menempel di sirip-siripnya. Membersihkannya dengan air bertekanan rendah dan sabun sering langsung mengembalikan performa. Saya melakukannya setahun sekali, dan hasilnya terasa.',
+    'Penyebab kedua, kipas elektrik yang lemah atau tidak bekerja. Kipas ini bertugas menarik udara melewati kondensor saat mobil berhenti. Kalau motornya lemah atau relay-nya bermasalah, AC akan dingin hanya saat mobil melaju. Ini mudah diperiksa di bengkel.',
+    'Penyebab ketiga, jumlah refrigerant yang berkurang. Kebocoran halus membuat tekanan turun, dan AC tidak lagi dingin optimal. Ini tidak selalu terlihat, karena sistemnya tertutup. Teknisi akan memeriksa tekanan dan mencari kebocoran dengan alat khusus.',
+    'Penyebab keempat, filter kabin yang tersumbat. Filter ini menyaring udara yang masuk ke kabin. Kalau kotor, aliran udara berkurang dan AC terasa lemah, walau sistemnya sehat. Penggantiannya murah dan bisa dilakukan sendiri di banyak model.',
+    'Penyebab kelima, kompresor yang mulai lemah. Ini yang paling mahal. Sebelum menyimpulkan itu, pastikan empat penyebab lain sudah diperiksa. Saya pernah ditawari ganti kompresor padahal kondensornya hanya kotor. Setelah dibersihkan, AC kembali dingin.',
+    { subjudul: "Kebiasaan agar AC tetap dingin di kemacetan" },
+    'Ada juga kebiasaan yang membantu. Saat parkir di bawah matahari, buka jendela sebentar sebelum menyalakan AC, agar udara panas keluar. Gunakan mode sirkulasi udara dalam kabin saat macet, tapi sesekali buka ke udara luar untuk mencegah embun dan udara pengap.',
+    'Kesimpulannya, AC yang tidak dingin saat macet bukan takdir iklim tropis. Itu gejala yang punya penyebab. Mulai dari yang murah: bersihkan kondensor, ganti filter kabin, periksa kipas. Jangan langsung percaya pada saran mengganti kompresor sebelum hal-hal sederhana diperiksa.',
+  ],
+}

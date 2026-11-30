@@ -1,0 +1,26 @@
+export default {
+  slug: 'mobil-cina-vs-jepang-lima-tahun',
+  judul: "Mobil Cina vs Jepang: siapa yang lebih tahan lima tahun?",
+  jenis: 'mobil',
+  topik: 'Perbandingan',
+  iso: '2026-09-18',
+  tanggal: '18 September 2026',
+  ringkas:
+    'Yang menentukan bukan asal merek, tapi ketersediaan suku cadang, jaringan servis, dan cara pemilik merawatnya.',
+  isi: [
+    'Di grup WhatsApp keluarga saya, perdebatan ini muncul setiap kali ada yang mau beli mobil. Yang senior bilang, "Jangan jauh-jauh, Jepang saja, tahan lama." Yang muda membalas, "Cina sekarang fiturnya lebih banyak, harganya lebih murah." Saya biasanya diam, karena jawabannya tidak sesederhana keduanya.',
+    { subjudul: "Modal awal mobil Cina dan Jepang" },
+    'Mari kita mulai dari data yang bisa dirasakan. Mobil Jepang punya keunggulan jaringan servis yang tersebar luas, ketersediaan suku cadang yang cepat, dan mekanik yang hafal seluk-beluknya. Ini bukan soal kualitas semata, tapi soal ekosistem. Mobil yang bisa diperbaiki di mana saja cenderung dianggap lebih tahan lama, karena kerusakan kecil cepat ditangani.',
+    'Mobil Cina unggul di fitur dan harga. Layar besar, kursi elektrik, kamera 360 derajat, dan berbagai asisten pengemudi yang di mobil Jepang hanya ada di varian tertinggi. Untuk pembeli baru, ini terasa seperti mendapat lebih banyak dengan uang yang sama.',
+    { subjudul: "Lima tahun menguji lebih dari mesin" },
+    'Tapi lima tahun itu waktu yang panjang. Yang diuji bukan hanya mesin, tapi seluruh sistem: elektronik, interior, karet-karet, dan dukungan purna jual. Di sinilah perbedaan mulai terlihat. Beberapa pemilik mobil Cina mengeluh soal getaran interior setelah tiga tahun, atau layar yang mulai lambat. Pemilik mobil Jepang mengeluh soal fitur yang tertinggal, tapi jarang soal mesin.',
+    'Perlu dicatat, ini bukan hukum mutlak. Ada mobil Cina yang awet dan minim keluhan, ada juga mobil Jepang yang rewel karena perawatan buruk. Saya pernah melihat mobil Jepang berumur sepuluh tahun dengan kondisi mesin prima, dan mobil Cina tiga tahun yang sudah harus mengganti beberapa modul elektronik. Tapi saya juga melihat sebaliknya.',
+    { subjudul: "3 faktor penentu ketahanan mobil" },
+    'Faktor yang paling menentukan sebenarnya tiga: ketersediaan suku cadang, kualitas jaringan servis, dan disiplin pemilik. Kalau suku cadang harus menunggu impor berbulan-bulan, mobil yang secara teknis bagus bisa jadi tidak terpakai. Kalau bengkel resmi jauh, pemilik cenderung menunda perawatan.',
+    'Untuk pengguna yang memakai mobil sampai sepuluh tahun lebih, saya cenderung menyarankan merek dengan ekosistem matang, kecuali Anda siap mengikuti jadwal servis dengan disiplin tinggi dan tidak keberatan mencari bengkel spesialis. Untuk pengguna yang mengganti mobil setiap tiga sampai empat tahun, mobil dengan fitur lengkap dan harga lebih rendah masuk akal, karena nilai jual kembali sebagian sudah dikompensasi harga beli.',
+    { subjudul: "Waspadai klaim garansi mobil Cina" },
+    'Yang perlu diwaspadai justru klaim garansi. Baca baik-baik. Ada garansi panjang yang ternyata berlaku terbatas pada komponen tertentu, sementara komponen elektronik hanya setahun. Ini penting karena justru elektronik yang paling sering bermasalah di mobil modern.',
+    'Kesimpulannya, pertanyaannya bukan Cina atau Jepang, tapi apa kebutuhan Anda dan seberapa siap Anda merawat. Mobil adalah mesin yang menua. Yang membuatnya bertahan bukan asal negaranya, melainkan perhatian pemiliknya dan dukungan di sekitarnya.',
+    'Kalau Anda memilih mobil Cina, cek jaringan bengkel di kota Anda dan tanyakan harga suku cadang utama sebelum membeli. Kalau memilih mobil Jepang, jangan malas servis hanya karena yakin "pasti awet". Keduanya bisa mengecewakan kalau diperlakukan sembarangan.',
+  ],
+}

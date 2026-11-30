@@ -1,0 +1,27 @@
+export default {
+  slug: 'jas-hujan-mahal-vs-murah',
+  judul: "Jas hujan motor mahal vs murah: bedanya terasa setelah dua jam",
+  jenis: 'motor',
+  topik: 'Perlengkapan',
+  iso: '2026-08-21',
+  tanggal: '21 Agustus 2026',
+  ringkas:
+    'Bukan soal basah atau tidak, tapi soal lembap, pandangan, dan apakah Anda bisa turun dari motor dengan selamat.',
+  isi: [
+    'Setiap musim hujan, saya membeli jas hujan baru. Bukan karena hobi belanja, tapi karena yang lama selalu bocor di tempat yang sama: bagian jahitan dan selangkangan. Saya sudah mencoba yang murah, yang sedang, dan yang mahal. Kesimpulannya, perbedaan harganya bukan mitos, tapi juga bukan jaminan.',
+    { subjudul: "Beda bahan dan potongan jas hujan" },
+    'Yang pertama membedakan adalah bahan. Jas hujan murah biasanya memakai plastik tipis atau nilon berlapis tipis. Ringan dan murah, tapi tidak tahan lama. Setelah beberapa kali dipakai, lapisannya retak dan air mulai merembes. Jas hujan mahal biasanya memakai bahan berlapis yang lebih tebal, dengan jahitan yang dilapisi pita anti air.',
+    'Kedua, soal potongan. Jas hujan murah sering hanya berbentuk ponco atau jaket longgar. Potongan seperti ini mudah berkibar saat berkendara dan bisa menutupi lampu serta spion. Jas hujan mahal biasanya punya potongan yang lebih pas, dengan pengikat di lengan dan kaki, sehingga tidak berkibar di kecepatan tinggi.',
+    { subjudul: "Ventilasi dan visor jas hujan" },
+    'Ketiga, soal ventilasi. Ini yang paling sering diabaikan. Jas hujan yang benar-benar kedap air juga menahan uap keringat. Setelah satu jam, bagian dalam bisa basah karena keringat, bukan karena hujan. Jas hujan mahal biasanya punya ventilasi di punggung atau ketiak. Kalau tidak ada, pilih bahan yang lebih breathable.',
+    'Keempat, soal visor. Banyak jas hujan memiliki penutup kepala yang menutupi sebagian wajah. Kalau terlalu longgar, penutup itu bisa menutupi pandangan saat menoleh. Saya pernah mengalami ini di jalan tol, dan rasanya seperti mengemudi dengan sebelah mata tertutup.',
+    { subjudul: "Warna dan reflektif untuk keselamatan" },
+    'Kelima, soal warna dan reflektif. Jas hujan gelap memang tidak cepat terlihat kotor, tapi juga sulit dilihat pengendara lain saat hujan. Jas hujan dengan elemen reflektif membantu. Kalau tidak ada, tambahkan stiker reflektif sendiri.',
+    'Keenam, soal kepraktisan. Jas hujan mahal kadang lebih sulit dilipat dan lebih berat. Kalau Anda harus membawanya setiap hari di bagasi motor, ukuran dan bobot menjadi pertimbangan. Ada juga model setelan dua bagian yang lebih nyaman untuk perjalanan jauh, tapi lebih repot dipakai.',
+    { subjudul: "Cara memilih jas hujan motor" },
+    'Jadi mana yang sebaiknya dipilih? Kalau Anda hanya sesekali kehujanan dalam perjalanan pendek, jas hujan murah cukup. Kalau Anda berkendara setiap hari, sering kehujanan dalam perjalanan panjang, atau bekerja sebagai pengemudi, jas hujan yang lebih baik sepadan harganya.',
+    'Yang penting, jangan pernah memakai jas hujan yang menutupi lampu dan spion. Saya sering melihat pengendara dengan ponco yang tertiup angin sampai menutupi lampu belakang. Itu berbahaya untuk diri sendiri dan orang lain.',
+    'Saran tambahan: simpan jas hujan di tempat yang mudah dijangkau, bukan di dasar bagasi yang penuh barang. Saat hujan turun, Anda tidak ingin mengeluarkan semua isi bagasi di pinggir jalan. Dan periksa jahitannya setiap awal musim hujan, karena kebocoran paling sering terjadi di sana.',
+    'Kesimpulannya, jas hujan bukan sekadar pelindung dari air, tapi bagian dari keselamatan berkendara. Yang mahal belum tentu cocok, tapi yang terlalu murah biasanya menuntut penggantian setiap musim. Hitung biaya totalnya, bukan hanya harga di rak.',
+  ],
+}

@@ -1,0 +1,27 @@
+export default {
+  slug: 'jok-kulit-vs-fabric',
+  judul: "Jok mobil kulit vs kain: mana yang lebih nyaman di iklim panas?",
+  jenis: 'mobil',
+  topik: 'Interior',
+  iso: '2026-07-17',
+  tanggal: '17 Juli 2026',
+  ringkas:
+    'Kulit terlihat mahal di ruang pamer, tapi di parkiran yang panas dia bisa jadi sumber penyesalan.',
+  isi: [
+    'Saya pernah meminjam mobil teman untuk perjalanan ke luar kota. Joknya kulit, hitam, dan mobilnya diparkir di halaman tanpa kanopi. Saat masuk pukul dua siang, saya duduk seperti di atas wajan. Butuh sepuluh menit dengan AC penuh sebelum suhu jok turun ke tingkat yang bisa ditahan.',
+    'Pengalaman itu membuat saya lebih menghargai jok kain. Tapi saya juga tidak bisa menutup mata bahwa jok kulit punya kelebihan. Jadi mari kita bandingkan dengan jujur, tanpa mitos.',
+    { subjudul: "Kelebihan dan kekurangan jok kain" },
+    'Kelebihan jok kain: tidak terlalu panas saat terkena sinar matahari langsung, terasa lebih lembut, dan lebih murah. Kain juga tidak mudah retak atau mengelupas seiring waktu. Untuk kendaraan keluarga yang diparkir di luar, kain sering lebih praktis.',
+    'Kekurangan jok kain: mudah kotor dan menyerap bau. Noda kopi atau tumpahan susu anak bisa sulit dibersihkan, apalagi kalau sudah mengering. Kain juga lebih mudah menyerap kelembapan, yang bisa memicu bau apek di musim hujan.',
+    { subjudul: "Kelebihan dan kekurangan jok kulit" },
+    'Kelebihan jok kulit: mudah dibersihkan, terlihat lebih mewah, dan tidak menyerap bau. Untuk kendaraan dengan penumpang yang sering membawa makanan atau minuman, kulit lebih praktis. Kulit berkualitas juga lebih tahan lama daripada kain tipis.',
+    'Kekurangan jok kulit: panas saat terpapar matahari, dingin saat malam, dan bisa retak atau mengelupas bila tidak dirawat. Kulit sintetis murah sering mengelupas setelah tiga sampai empat tahun, terutama di bagian yang sering bergesekan.',
+    { subjudul: "Jok kulit perforated sebagai jalan tengah" },
+    'Lalu bagaimana dengan kulit perforated atau ventilated seat? Ini kompromi yang cukup baik. Kulit yang berlubang memungkinkan aliran udara, sehingga tidak sepanas kulit biasa. Mobil modern sering menambahkan ventilasi kursi yang meniupkan udara dingin. Sayangnya fitur ini biasanya ada di varian atas.',
+    'Yang juga penting, warna. Jok kulit hitam menyerap panas paling banyak. Jok kulit warna terang lebih sejuk, tapi lebih mudah terlihat kotor. Kain dengan warna gelap lebih toleran terhadap noda dan tidak sepanas kulit hitam.',
+    { subjudul: "Cara memilih jok sesuai kebiasaan" },
+    'Saran saya, pilih berdasarkan kebiasaan. Kalau mobil sering diparkir di bawah matahari dan Anda tidak punya kanopi, jok kain lebih nyaman. Kalau mobil sering dipakai membawa anak kecil dan Anda ingin mudah membersihkan, kulit atau kulit sintetis berkualitas masuk akal. Kalau Anda memilih kulit, investasikan pada kaca film yang baik dan penutup kaca saat parkir.',
+    'Yang tidak saya sarankan adalah membeli kulit sintetis murah hanya karena tampilannya. Dalam dua sampai tiga tahun, lapisan luarnya bisa mengelupas dan membuat interior terlihat lebih tua daripada mobilnya.',
+    'Kesimpulannya, tidak ada yang mutlak lebih baik. Kulit dan kain adalah kompromi antara kenyamanan, perawatan, dan tampilan. Yang penting, Anda membelinya dengan sadar, bukan karena ruang pamer ber-AC membuat keduanya terasa sama.',
+  ],
+}

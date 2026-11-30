@@ -1,0 +1,25 @@
+export default {
+  slug: 'mudik-tol-trans-jawa-mobil-kecil',
+  judul: "Mudik lewat tol Trans Jawa: kenapa mobil kecil terasa tersiksa",
+  jenis: 'mobil',
+  topik: 'Perjalanan',
+  iso: '2026-11-06',
+  tanggal: '6 November 2026',
+  ringkas:
+    'Bukan soal tenaga mesin, tapi soal duduk delapan jam di kabin yang dirancang untuk perjalanan dua jam.',
+  isi: [
+    'Setiap menjelang libur panjang, saya menerima pertanyaan yang sama dari teman dan kerabat: mobil kecil saya kuat tidak untuk mudik ke Jawa Tengah? Jawaban saya selalu, kuat. Pertanyaan berikutnya, nyaman tidak? Nah, di situ saya berhenti sebentar.',
+    'Tahun lalu saya ikut rombongan kecil, tiga mobil, berangkat tengah malam dari Jakarta. Dua mobil MPV tujuh penumpang, satu mobil kota kecil yang dipakai berdua bersama koper dan tas belanja oleh-oleh. Saya kebagian yang kecil, di kursi belakang. Seratus kilometer pertama menyenangkan. Tiga ratus kilometer kemudian, saya mulai paham kenapa orang membeli mobil yang lebih besar.',
+    { subjudul: "5 hal yang bikin cepat capek di tol" },
+    'Pertama soal ruang kaki. Mobil kecil memang cukup untuk perjalanan ke kantor, tapi ketika Anda duduk selama empat jam tanpa bisa meluruskan kaki, lutut mulai protes. Kursi belakangnya pendek, sandarannya tegak, dan tidak ada penopang paha. Dalam perjalanan pendek itu tidak terasa, dalam perjalanan panjang itu jadi siksaan kecil yang menumpuk.',
+    'Kedua soal suspensi. Tol Trans Jawa memang halus, tapi tidak seluruhnya. Sambungan beton, tambalan aspal, dan jalan yang bergelombang pelan masih ada. Mobil kecil biasanya memakai suspensi dengan langkah pendek dan ban profil rendah. Hasilnya, guncangan diteruskan ke kabin. Setelah enam jam, badan terasa seperti habis naik angkutan umum.',
+    'Ketiga soal kebisingan. Ini yang paling sering diabaikan saat membeli mobil. Di kecepatan seratus kilometer per jam, suara angin dan suara ban masuk ke kabin. Kalau Anda hanya memakai mobil di dalam kota, hal ini tidak pernah terasa. Tapi delapan jam mendengar dengung yang sama membuat telinga dan kepala lelah. Saya bahkan sempat memasang earphone tanpa musik, hanya untuk meredam.',
+    'Keempat soal tangki dan jadwal berhenti. Mobil kecil umumnya bertangki kecil, jadi lebih sering mampir ke rest area. Sebenarnya ini bukan masalah kalau rombongan sabar. Masalahnya, saat arus mudik, rest area penuh dan antrean masuk bisa memakan waktu setengah jam. Mobil dengan tangki besar bisa melewati dua rest area sekaligus. Kami tidak bisa.',
+    { subjudul: "Cara membuat perjalanan mobil kecil nyaman" },
+    'Tapi saya tidak mau menutup tulisan ini dengan nada pesimis. Mobil kecil tetap bisa dipakai mudik, asal beberapa hal disiapkan. Pertama, jangan penuhi kabin dengan barang. Bagasi penuh sampai menyentuh atap membuat suspensi bekerja lebih keras dan pandangan ke belakang terganggu. Kedua, atur jadwal istirahat tiap dua jam, bukan menunggu capek. Ketiga, cek tekanan angin ban sebelum berangkat, jangan setelah di jalan.',
+    'Keempat, dan ini sering dilupakan, atur posisi duduk sejak awal. Sandaran sedikit dimiringkan, setir didekatkan, dan jangan menyimpan barang di ruang kaki. Perbedaan kecil ini terasa setelah jam keenam. Kelima, pakai peredam tambahan kalau memang mobilnya berisik, tapi jangan mengorbankan keamanan dengan menutup jalur udara.',
+    { subjudul: "Mobil besar bukan jaminan mudik nyaman" },
+    'Yang perlu diingat, mobil besar bukan jaminan perjalanan nyaman. Saya pernah menumpang MPV yang suspensinya sudah lelah dan kabinnya berisik karena karet pintu menua. Rasanya lebih melelahkan daripada mobil kecil yang terawat. Jadi kuncinya bukan sekadar ukuran, tapi kondisi kendaraan dan cara kita mengemudi.',
+    'Kalau Anda mudik dengan mobil kecil tahun ini, tidak perlu minder. Berangkat lebih pagi, berhenti lebih sering, dan jangan memaksakan kecepatan tinggi hanya karena mobil di belakang menyorot lampu. Perjalanan jauh itu bukan lomba. Yang sampai dengan tenang, dia yang menang.',
+  ],
+}

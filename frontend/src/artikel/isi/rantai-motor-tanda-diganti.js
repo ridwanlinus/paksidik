@@ -1,0 +1,28 @@
+export default {
+  slug: 'rantai-motor-tanda-diganti',
+  judul: "Rantai motor: tanda harus diganti, bukan hanya disetel",
+  jenis: 'motor',
+  topik: 'Perawatan',
+  iso: '2026-08-14',
+  tanggal: '14 Agustus 2026',
+  ringkas:
+    'Rantai yang sudah melar tidak bisa diselamatkan dengan menyetel terus-menerus. Justru itu yang merusak gir.',
+  isi: [
+    'Saya pernah mendengar suara aneh dari motor saya. Klik-klik halus setiap kali roda berputar. Saya pikir hanya rantai kendor, jadi saya setel. Seminggu kemudian suaranya kembali, lebih keras. Setelah tiga kali menyetel dalam sebulan, saya baru sadar: rantainya sudah habis, bukan kendor.',
+    { subjudul: "Rantai motor aus perlahan, bukan tiba-tiba" },
+    'Rantai motor adalah komponen yang aus secara perlahan. Setiap putaran membuat pin dan bushing bergesek, dan lama-lama jarak antar pin bertambah. Inilah yang disebut rantai melar. Rantai yang melar tidak bisa kembali normal, walau disetel sekencang apa pun.',
+    { subjudul: "5 tanda rantai motor harus diganti" },
+    'Tanda pertama, rantai perlu disetel terlalu sering. Kalau Anda menyetel rantai setiap satu atau dua minggu, itu tanda rantai sudah aus. Rantai sehat cukup disetel setiap beberapa bulan, atau saat tensioner menunjukkan tanda.',
+    'Tanda kedua, ada bagian yang sangat kencang dan bagian yang sangat kendor saat roda diputar. Ini tanda rantai tidak lagi seragam. Bagian yang kencang akan membebani bearing dan gir, sementara bagian yang kendor membuat rantai mudah lepas.',
+    'Tanda ketiga, suara kasar saat berjalan. Suara klik atau getaran yang terasa di footstep bisa berasal dari rantai yang sudah tidak pas dengan gir. Kalau dibiarkan, gigi gir akan aus dan harus diganti bersamaan.',
+    'Tanda keempat, warna dan kondisi visual. Rantai yang berkarat, kering, atau memiliki pin yang macet harus segera diperhatikan. Rantai yang macet tidak bisa melentur dengan baik, dan ini mempercepat keausan gir.',
+    'Tanda kelima, rantai sudah tidak bisa ditarik keluar dari gir belakang lebih dari seperempat gigi. Kalau bisa ditarik jauh, itu tanda keausan sudah parah.',
+    { subjudul: "Ganti rantai, ganti gir juga" },
+    'Yang sering terjadi, orang hanya mengganti rantai tanpa mengganti gir. Padahal gir yang sudah aus akan cepat merusak rantai baru. Rantai dan gir sebaiknya diganti bersamaan, karena keduanya saling membentuk.',
+    'Soal perawatan, rantai butuh pelumasan berkala. Setelah terkena hujan atau mencuci motor, beri pelumas rantai. Jangan memakai oli bekas mesin, karena oli bekas mengandung kotoran yang mempercepat keausan. Pelumas rantai khusus harganya tidak mahal, dan cukup dipakai beberapa bulan.',
+    'Ketegangan rantai juga perlu diperhatikan. Terlalu kencang membebani bearing transmisi, terlalu kendor mudah lepas. Ikuti spesifikasi di buku manual, dan periksa saat motor tanpa beban penumpang.',
+    { subjudul: "Risiko rantai putus di jalan" },
+    'Kalau rantai putus di jalan, risikonya besar. Rantai bisa melilit roda belakang dan mengunci, atau merusak crankcase. Saya pernah melihat motor yang rantainya putus dan menembus rumah mesin. Biayanya jauh lebih besar daripada mengganti rantai lebih awal.',
+    'Kesimpulannya, jangan menganggap suara klik sebagai hal biasa. Rantai yang sehat tidak berisik. Kalau Anda sudah tiga kali menyetel dalam sebulan, jangan menyetel lagi. Ganti rantai dan gir, lalu rawat dengan benar.',
+  ],
+}
