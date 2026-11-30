@@ -5,3 +5,5 @@ backend/lease-server
 .env
 deploy_keys/
 data/
+.vercel
+.env*
