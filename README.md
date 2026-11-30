@@ -95,6 +95,10 @@ Seluruh isi `frontend/dist/` adalah hasil akhir yang harus berada di docroot hos
   ```
   Pakai `cd dist` sebelum zip (bukan `zip -r dist`) agar `index.html`, `assets/`, dan `api/` langsung berada di root docroot. Pastikan juga `.htaccess` ikut terunggah — File Manager kadang menyembunyikan berkas titik.
 
+### Cermin di Vercel
+
+`vercel.json` di akar repo membuat <https://gadaicepatbpkb.vercel.app> menyajikan isi yang sama dengan `lease.najco.id`: build dijalankan dari `frontend/` (hasil `dist/`), rute SPA jatuh ke `index.html` seperti `.htaccess`, dan `/api/*` diteruskan ke `https://lease.najco.id/api/*` karena hosting Vercel tidak menjalankan PHP — jadi form pengajuan dan CRM memakai database yang sama dengan produksi. Berkas PHP tidak ikut disajikan sebagai teks biasa. Proyek Vercel harus memakai **Root Directory** akar repo (`./`); bila diarahkan ke `frontend/`, `frontend/vercel.json` yang berlaku dengan isi setara.
+
 ## CRM kanban
 
 Tahapan pipeline ada di kolom `status`: `baru` → `verifikasi` → `disetujui` / `ditolak`.

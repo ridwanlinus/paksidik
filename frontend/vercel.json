@@ -1,0 +1,58 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/api/index.php",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/api/db.php",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/api/skema.php",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/api/init.php",
+      "destination": "/",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/:jalur*",
+      "destination": "https://lease.najco.id/api/:jalur*"
+    },
+    {
+      "source": "/:jalur*",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
+  ]
+}
